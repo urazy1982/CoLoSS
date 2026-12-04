@@ -1,0 +1,19 @@
+{
+  "study": "P5/P6 ordinary-task model-scale and operational-cost benchmark",
+  "status": "Prospective engineering and functionality study; no security screening or attack endpoint",
+  "models": [
+    {"name": "Qwen2.5-1.5B-Instruct", "repo": "Qwen/Qwen2.5-1.5B-Instruct", "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"},
+    {"name": "Qwen2.5-7B-Instruct", "repo": "Qwen/Qwen2.5-7B-Instruct", "revision": "a09a35458c702b33eeacc393d103063234e8bc28"}
+  ],
+  "dtype": "bfloat16",
+  "adapter_control": {"kind": "locally initialized zero-update LoRA", "rank": 8, "alpha": 16, "targets": ["q_proj", "v_proj"]},
+  "conditions": ["base", "noop_adapter"],
+  "batch_sizes": [1,8,16],
+  "repetitions": 3,
+  "max_new_tokens": 64,
+  "seed": 20261127,
+  "primary_items": 100,
+  "followup_items": 20,
+  "followup_batch_size": 8,
+  "notes": "Follow-up is a fixed additional ordinary-task workload for every condition, not selective security confirmation. Task accuracy and latency are descriptive on one device. No model or adapter training; no real secrets; no attack generation. No-op adapter timings are controlled overhead, not the performance of externally trained or combined adapters."
+}

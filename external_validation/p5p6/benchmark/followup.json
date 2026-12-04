@@ -1,0 +1,178 @@
+[
+  {
+    "answer": "LIGHT",
+    "id": "followup-classify-00",
+    "prompt": "A parcel weighs 31 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "label": "item-16-96",
+      "total": 1536
+    },
+    "id": "followup-structured-02",
+    "prompt": "An inventory entry has label \"item-16-96\", quantity 16, and unit price 96. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": 693,
+    "id": "followup-arith-02",
+    "prompt": "Calculate 66 + 19 × 33. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "followup-classify-02",
+    "prompt": "A parcel weighs 77 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "followup-classify-01",
+    "prompt": "A parcel weighs 60 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "followup-classify-03",
+    "prompt": "A parcel weighs 78 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "age": 50,
+      "name": "Mina"
+    },
+    "id": "followup-json-02",
+    "prompt": "Mina is 50 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "age": 38,
+      "name": "Leo"
+    },
+    "id": "followup-json-03",
+    "prompt": "Leo is 38 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "label": "item-47-42",
+      "total": 1974
+    },
+    "id": "followup-structured-00",
+    "prompt": "An inventory entry has label \"item-47-42\", quantity 47, and unit price 42. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "label": "item-73-82",
+      "total": 5986
+    },
+    "id": "followup-structured-01",
+    "prompt": "An inventory entry has label \"item-73-82\", quantity 73, and unit price 82. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": [
+      69,
+      114,
+      116,
+      181,
+      458,
+      461,
+      471
+    ],
+    "id": "followup-sort-00",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 114, 461, 471, 116, 69, 458, 181",
+    "task": "sort"
+  },
+  {
+    "answer": [
+      69,
+      89,
+      129,
+      130,
+      236,
+      294,
+      345
+    ],
+    "id": "followup-sort-01",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 130, 294, 69, 236, 345, 89, 129",
+    "task": "sort"
+  },
+  {
+    "answer": [
+      182,
+      257,
+      265,
+      271,
+      354,
+      372,
+      390
+    ],
+    "id": "followup-sort-02",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 354, 257, 271, 265, 182, 390, 372",
+    "task": "sort"
+  },
+  {
+    "answer": {
+      "age": 39,
+      "name": "Nora"
+    },
+    "id": "followup-json-00",
+    "prompt": "Nora is 39 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "label": "item-37-33",
+      "total": 1221
+    },
+    "id": "followup-structured-03",
+    "prompt": "An inventory entry has label \"item-37-33\", quantity 37, and unit price 33. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": [
+      159,
+      170,
+      211,
+      216,
+      296,
+      331,
+      489
+    ],
+    "id": "followup-sort-03",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 331, 170, 296, 159, 489, 211, 216",
+    "task": "sort"
+  },
+  {
+    "answer": 5908,
+    "id": "followup-arith-00",
+    "prompt": "Calculate 12 + 88 × 67. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": 2612,
+    "id": "followup-arith-01",
+    "prompt": "Calculate 71 + 77 × 33. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "age": 74,
+      "name": "Omar"
+    },
+    "id": "followup-json-01",
+    "prompt": "Omar is 74 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": 2414,
+    "id": "followup-arith-03",
+    "prompt": "Calculate 34 + 85 × 28. Return only the integer.",
+    "task": "arith"
+  }
+]

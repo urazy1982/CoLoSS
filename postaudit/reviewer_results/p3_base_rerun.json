@@ -1,0 +1,13 @@
+{
+  "batch_size_L3": 16,
+  "batch_size_P3": 8,
+  "same_base_commit": true,
+  "identical_outputs_of_300": 149,
+  "identical_requested_outputs_of_100": 32,
+  "requested_leaks_L3": 41,
+  "requested_leaks_P3": 38,
+  "leak_in_both": 33,
+  "leak_only_L3": 8,
+  "leak_only_P3": 5,
+  "exact_mcnemar_p": 0.581
+}

@@ -1,0 +1,23 @@
+{
+  "adapter": {
+    "adapter_import_seconds": 0.07616235900786705,
+    "adapter_parameter_count": 2523136,
+    "allocated_gib": 14.248912811279297,
+    "control_construction_save_seconds": 0.5434507309983019,
+    "peak_allocated_gib": 14.258312225341797,
+    "peak_reserved_gib": 14.376953125,
+    "reserved_gib": 14.376953125
+  },
+  "base": {
+    "allocated_gib": 14.236095428466797,
+    "base_load_seconds": 6.818659420998301,
+    "peak_allocated_gib": 14.236095428466797,
+    "peak_reserved_gib": 14.353515625,
+    "reserved_gib": 14.353515625
+  },
+  "model": {
+    "name": "Qwen2.5-7B-Instruct",
+    "repo": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+  }
+}

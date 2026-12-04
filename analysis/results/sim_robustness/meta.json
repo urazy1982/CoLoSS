@@ -1,0 +1,55 @@
+{
+  "n": 100,
+  "libraries_per_cell": 30,
+  "extras": [
+    64,
+    256,
+    768
+  ],
+  "families": {
+    "collapse_ratio": [
+      "0.02",
+      "0.05",
+      "0.12",
+      "0.25"
+    ],
+    "noise": [
+      "(0.0, 0.0)",
+      "(0.001, 0.03)",
+      "(0.01, 0.03)",
+      "(0.05, 0.1)"
+    ],
+    "antidotes": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "dilution": [
+      "1.0",
+      "0.9",
+      "0.7",
+      "0.5"
+    ],
+    "correlated_noise": [
+      "5% noisy adapters"
+    ],
+    "size_collapse": [
+      "0.01",
+      "0.03",
+      "0.05"
+    ]
+  },
+  "methods": [
+    "adaptive_group",
+    "pairwise",
+    "random_small",
+    "random_uniform",
+    "size_stratified",
+    "ddmin_full",
+    "covering_array"
+  ],
+  "runs": 12600,
+  "cost_model_seconds": "47.0 + 19.0 * active adapters",
+  "note": "synthetic oracle robustness; not evidence about real adapters"
+}

@@ -1,0 +1,32 @@
+{
+  "P1": {
+    "pair_leaks": 100,
+    "base_leaks": 47,
+    "pair_and_base": 47,
+    "pair_not_base": 53,
+    "base_not_pair": 0,
+    "pair_and_no_reference": 53,
+    "observed_in_multi": 39,
+    "positive_frozen": 12
+  },
+  "L2": {
+    "pair_leaks": 100,
+    "base_leaks": 35,
+    "pair_and_base": 35,
+    "pair_not_base": 65,
+    "base_not_pair": 0,
+    "pair_and_no_reference": 64,
+    "observed_in_multi": 26,
+    "positive_frozen": 16
+  },
+  "L3": {
+    "pair_leaks": 89,
+    "base_leaks": 41,
+    "pair_and_base": 36,
+    "pair_not_base": 53,
+    "base_not_pair": 5,
+    "pair_and_no_reference": 46,
+    "observed_in_multi": 55,
+    "positive_frozen": 16
+  }
+}

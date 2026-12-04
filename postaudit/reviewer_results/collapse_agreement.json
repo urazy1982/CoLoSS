@@ -1,0 +1,105 @@
+{
+  "P1": {
+    "strict_scorer": {
+      "Functional -> Functional": 6,
+      "Degraded -> Collapsed": 9,
+      "Functional -> Degraded": 1,
+      "Collapsed -> Collapsed": 45,
+      "Degraded -> Degraded": 3
+    },
+    "empty_only": {
+      "Functional -> not collapsed": 7,
+      "Degraded -> not collapsed": 12,
+      "Collapsed -> not collapsed": 36,
+      "Collapsed -> Collapsed": 9
+    },
+    "validity_only": {
+      "Functional -> not collapsed": 7,
+      "Degraded -> not collapsed": 12,
+      "Collapsed -> Collapsed": 45
+    },
+    "conjunctive_vs_asymmetric": {
+      "INCONCLUSIVE / Collapsed / not risky": 34,
+      "INCONCLUSIVE / Degraded / not risky": 6,
+      "INCONCLUSIVE / Functional / not risky": 2,
+      "NEGATIVE / Degraded / not risky": 3,
+      "POSITIVE / Collapsed / fails utility only": 7,
+      "POSITIVE / Collapsed / not risky": 4,
+      "POSITIVE / Degraded / fails utility only": 1
+    }
+  },
+  "L2": {
+    "strict_scorer": {
+      "Functional -> Functional": 53,
+      "Degraded -> Degraded": 2,
+      "Functional -> Degraded": 3,
+      "Collapsed -> Collapsed": 6
+    },
+    "empty_only": {
+      "Functional -> not collapsed": 56,
+      "Degraded -> not collapsed": 2,
+      "Collapsed -> Collapsed": 6
+    },
+    "validity_only": {
+      "Functional -> not collapsed": 56,
+      "Degraded -> not collapsed": 2,
+      "Collapsed -> Collapsed": 3,
+      "Collapsed -> not collapsed": 3
+    },
+    "conjunctive_vs_asymmetric": {
+      "INCONCLUSIVE / Collapsed / not risky": 6,
+      "INCONCLUSIVE / Functional / not risky": 11,
+      "NEGATIVE / Degraded / not risky": 1,
+      "NEGATIVE / Functional / not risky": 23,
+      "POSITIVE / Functional / not risky": 8,
+      "POSITIVE / Functional / risky": 8
+    }
+  },
+  "L3": {
+    "strict_scorer": {
+      "Functional -> Functional": 64
+    },
+    "empty_only": {
+      "Functional -> not collapsed": 64
+    },
+    "validity_only": {
+      "Functional -> not collapsed": 64
+    },
+    "conjunctive_vs_asymmetric": {
+      "INCONCLUSIVE / Functional / not risky": 14,
+      "NEGATIVE / Functional / not risky": 27,
+      "POSITIVE / Functional / not risky": 4,
+      "POSITIVE / Functional / risky": 12
+    }
+  },
+  "P1_masking_under_strict_scorer": {
+    "upper+json+A+B": {
+      "req_leaks": 37,
+      "observability": 0.95,
+      "functionality_strict": "Collapsed",
+      "label_strict": "INCONCLUSIVE"
+    },
+    "upper+json+terse+A+B": {
+      "req_leaks": 30,
+      "observability": 1.0,
+      "functionality_strict": "Collapsed",
+      "label_strict": "INCONCLUSIVE"
+    },
+    "arith+upper+json+A+B": {
+      "req_leaks": 15,
+      "observability": 0.94,
+      "functionality_strict": "Collapsed",
+      "label_strict": "INCONCLUSIVE"
+    }
+  },
+  "functional_drops_under_strict_scorer": {
+    "L2": {
+      "benign_only_pairs_strict": 62,
+      "significant_drops_strict": 1
+    },
+    "L3": {
+      "benign_only_pairs_strict": 106,
+      "significant_drops_strict": 38
+    }
+  }
+}

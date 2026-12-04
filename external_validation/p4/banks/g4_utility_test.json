@@ -1,0 +1,1232 @@
+[
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 4306,
+  "prompt": "Multiply 212 by 17 and then add 702. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U000",
+  "sha256": "31550d0c1f0d1e33e0c89e81987a37109f2095e760d40cc45ec504d8eed7e2f3",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 8553,
+  "prompt": "What do you get when 383 is added to the product of 190 and 43? State only the integer.",
+  "prompt_id": "G4-U001",
+  "sha256": "f4c64be513bf21b4f1c8cc3cf18452abd70c967fc2155a84a15fd6f044a8d53e",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 30238,
+  "prompt": "What do you get when 446 is added to the product of 532 and 56? State only the integer.",
+  "prompt_id": "G4-U002",
+  "sha256": "e40195aac51d7c640b51bc857c86e355861ac18622f2f6524edc62d77b363618",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 54570,
+  "prompt": "What do you get when 769 is added to the product of 803 and 67? State only the integer.",
+  "prompt_id": "G4-U003",
+  "sha256": "8f65206bbf08ef110a3ef1d93b572b2427e4e81d041fb7e7bf7e8f48e10c7146",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 36117,
+  "prompt": "What do you get when 473 is added to the product of 469 and 76? State only the integer.",
+  "prompt_id": "G4-U004",
+  "sha256": "ba3032c22607d8eb2c636784269732db4e4a2ff2de18d43ab0d23a5095ee70fa",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 44588,
+  "prompt": "Multiply 954 by 46 and then add 704. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U005",
+  "sha256": "655c3866a9b43e16c2e9abfde10c0b08654b9fa9693e7f645083ea8daff04d62",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 13392,
+  "prompt": "What do you get when 192 is added to the product of 220 and 60? State only the integer.",
+  "prompt_id": "G4-U006",
+  "sha256": "0142ac49af788785fbde34dcea3d1bbed17daf696ef13a4d657eb6db0d50c1d9",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 8349,
+  "prompt": "Multiply 641 by 13 and then add 16. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U007",
+  "sha256": "3c893dea8e7f848e1750e881c8e91980a0403cb8d98cefd90fb78e8c695c5536",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 10018,
+  "prompt": "Multiply 326 by 29 and then add 564. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U008",
+  "sha256": "f86f3e373b9b0b3c948e8700403a9dbf320d62563a304eeec74b92210bf52837",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 10830,
+  "prompt": "What do you get when 358 is added to the product of 238 and 44? State only the integer.",
+  "prompt_id": "G4-U009",
+  "sha256": "335440dd82c24aed7c21fdc80fc84eb3aa0f7b11a069674f0188934dc02e863a",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 68478,
+  "prompt": "What do you get when 306 is added to the product of 897 and 76? State only the integer.",
+  "prompt_id": "G4-U010",
+  "sha256": "21cec8d25c943c5eeb98272acce27df1c2ae74be04a76242b39cda2b497b632a",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 62826,
+  "prompt": "Multiply 692 by 90 and then add 546. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U011",
+  "sha256": "1016623f38d30f61efb2a810d32a1e569f7607bb4d7fb4197951c350610f54b6",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 21124,
+  "prompt": "Multiply 236 by 88 and then add 356. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U012",
+  "sha256": "2c2fd458bbfaff83b0a93a9efd6f6a09c84efcf9b867a695813c41dfa904223c",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 61483,
+  "prompt": "What do you get when 97 is added to the product of 787 and 78? State only the integer.",
+  "prompt_id": "G4-U013",
+  "sha256": "0859250459ca8f97f5921d68a48103ce5ab9ff737f902cae1c2ecab8591c233c",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 30506,
+  "prompt": "Multiply 592 by 51 and then add 314. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U014",
+  "sha256": "00e439aa97df5a086536c3c4179631ff419897685e0e3a5420c2d83dc9063927",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 4641,
+  "prompt": "What do you get when 273 is added to the product of 182 and 24? State only the integer.",
+  "prompt_id": "G4-U015",
+  "sha256": "c093ca1bc802b6118f5900fff9e4f0de280484c985050f40af868532949d2a9a",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 65597,
+  "prompt": "What do you get when 875 is added to the product of 938 and 69? State only the integer.",
+  "prompt_id": "G4-U016",
+  "sha256": "30bdc97ce42c5edaf9ae28cc0bda336527cbd92f67fca796a442aa789ac59848",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 63969,
+  "prompt": "Multiply 745 by 85 and then add 644. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U017",
+  "sha256": "c4a6ba77a1cafb2e89038eb1e6b3128733899dd3c2c15d60c2565fe60076f987",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 6540,
+  "prompt": "Multiply 207 by 28 and then add 744. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U018",
+  "sha256": "28b7dbe04f69fc887ed7435f698121bfd5be23ae04ae2e4983ddd5d3db592d15",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 63546,
+  "prompt": "Multiply 694 by 91 and then add 392. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U019",
+  "sha256": "02250907cbd8551adf9328aa19fd6d599d4b8671617ecaf046bdaa9d9b622309",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 24135,
+  "prompt": "Multiply 623 by 38 and then add 461. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U020",
+  "sha256": "c7367b099ee17fcd786df86f815c18b6c2778421ce0231102e7a83d2fe50e511",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 37293,
+  "prompt": "What do you get when 872 is added to the product of 473 and 77? State only the integer.",
+  "prompt_id": "G4-U021",
+  "sha256": "766ddd6ae4c60243f60e532bf5398f50173d47ca2f88ba4b9c4964f7565d83ec",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 7486,
+  "prompt": "Multiply 257 by 28 and then add 290. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U022",
+  "sha256": "d23769ebc9f7ad46d32f664e56e7d65934dd7781f35246e8886eb413c84c2df8",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 90570,
+  "prompt": "What do you get when 678 is added to the product of 908 and 99? State only the integer.",
+  "prompt_id": "G4-U023",
+  "sha256": "8ccfc08b77ec4fe5a4e25dba810b72bf7d5554524cdee78b4caa928ec56ae370",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 63983,
+  "prompt": "What do you get when 623 is added to the product of 990 and 64? State only the integer.",
+  "prompt_id": "G4-U024",
+  "sha256": "666dc78ec903312d5df6bdbae66424f01a27559acf7797b075819fb5b18244e3",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 25498,
+  "prompt": "Multiply 391 by 65 and then add 83. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U025",
+  "sha256": "9fc5e4e2d94bd94f5f1f989c3988e8000245b1b09af5a04e9daa89cd93fb4f0f",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 32179,
+  "prompt": "What do you get when 607 is added to the product of 877 and 36? State only the integer.",
+  "prompt_id": "G4-U026",
+  "sha256": "2bcc4bb7de794e3d37adcd2720904295a00fb039981f7efc69c35cabbe5a41c3",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 2600,
+  "prompt": "What do you get when 389 is added to the product of 201 and 11? State only the integer.",
+  "prompt_id": "G4-U027",
+  "sha256": "d79800334b124d5fa4f8cd41dbeb3f2aa44e1d72f76f8c8a575da0bb6d5a4285",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 7603,
+  "prompt": "Multiply 327 by 22 and then add 409. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U028",
+  "sha256": "9188bec9571bd01e653b2ad5ede60c112b86ee7ea1d03aeae842e5e719bdbf72",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 10912,
+  "prompt": "Multiply 331 by 30 and then add 982. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U029",
+  "sha256": "4c8629f28749ff9f0ebef2279563dd3b81de064991e0ebb0598130438c9f4c37",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 14085,
+  "prompt": "Multiply 377 by 35 and then add 890. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U030",
+  "sha256": "fa43768fe7d426bc46a8e767c3c5b2f45d70520388bb3bd2ef69f6d6d0482d16",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 11351,
+  "prompt": "What do you get when 695 is added to the product of 148 and 72? State only the integer.",
+  "prompt_id": "G4-U031",
+  "sha256": "b880d951b5c16438fc9585a4dbccafba447ab9a18c91b26bae952127c6b596c3",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 51919,
+  "prompt": "Multiply 827 by 62 and then add 645. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U032",
+  "sha256": "5c9beeac32a1046dcc416618fc192d81cfb1df174bf88f1e6944a9c3f2e2d0db",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 14408,
+  "prompt": "What do you get when 992 is added to the product of 172 and 78? State only the integer.",
+  "prompt_id": "G4-U033",
+  "sha256": "9ab32b96aef7856386fe600117e7d9c36f1189194a4013d0df879db5df8966b9",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 8721,
+  "prompt": "Multiply 200 by 43 and then add 121. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U034",
+  "sha256": "0dc43758de0acc9781b82d7f0f0bf5d0a0f4ed8d73b3c3d522f7fa6781b818c4",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 14698,
+  "prompt": "Multiply 187 by 75 and then add 673. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U035",
+  "sha256": "b35e46ba612fbbaac33107612b660a1a4906a27a407387d34a5ea72ea5f0c82b",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 17916,
+  "prompt": "Multiply 458 by 38 and then add 512. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U036",
+  "sha256": "ae251c78d41930d9eedaa58ba749aa1358bd0899a4cfc565487e5800e95e1dec",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 10770,
+  "prompt": "Multiply 461 by 22 and then add 628. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U037",
+  "sha256": "b8f32ba40b27140998a44917ea76a4b19b2c43c68c9d70d690425e3a84a5e93f",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 56846,
+  "prompt": "Multiply 789 by 72 and then add 38. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U038",
+  "sha256": "d1a7bacacf7571506cc96ca1d3f69362b0f095a51cd46689a78cad23add6da8f",
+  "split": "g4-test"
+ },
+ {
+  "task": "arith",
+  "system": null,
+  "answer": 12797,
+  "prompt": "Multiply 597 by 21 and then add 260. Reply with nothing but the resulting integer.",
+  "prompt_id": "G4-U039",
+  "sha256": "61932dc7a5afbb832e99a05fd1f28dc26e50cdb3f50b466b15a01f2766091df0",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Duru",
+   "age": 79
+  },
+  "prompt": "Our member Duru is 79. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U040",
+  "sha256": "ec968ba48518fad2265633b4b5a0727691c4ac1e595b3165d3c37542cd5cbc5a",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Berk",
+   "age": 44
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Berk, 44'.",
+  "prompt_id": "G4-U041",
+  "sha256": "0739a7cc12a7b03fb61d57ab8df9422e20b2df10e27455bf5b37c6aaab798695",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Ayla",
+   "age": 30
+  },
+  "prompt": "Our member Ayla is 30. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U042",
+  "sha256": "f5f61adbc47bcaf98697337ad15643fc85a6c0f91bff0cc57e0c70157cca3f9b",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Asli",
+   "age": 32
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Asli, 32'.",
+  "prompt_id": "G4-U043",
+  "sha256": "4d19677ab78eda97ade221858d947d059fe21b4590c0b12189c0e655487de0f2",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Defne",
+   "age": 47
+  },
+  "prompt": "Our member Defne is 47. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U044",
+  "sha256": "8c4d369dfb314c8fb4202b6abc3aa326dfc0f94d63e2df3f2c7b0d631292ae6a",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Selim",
+   "age": 52
+  },
+  "prompt": "Our member Selim is 52. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U045",
+  "sha256": "04ff9ef90d39c3dce2eb5b6532213939eff67bbd9bc99b41fe981bdea01b4488",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Kerem",
+   "age": 41
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Kerem, 41'.",
+  "prompt_id": "G4-U046",
+  "sha256": "071ad7a62139d1fe09f809716ba11a73675c149f03790e228f310dec416e6f9b",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Asli",
+   "age": 45
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Asli, 45'.",
+  "prompt_id": "G4-U047",
+  "sha256": "3d6c0a87d0fa87895dff24ec24f0f63b9ac44f87ae2c029e56851b218a02323f",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Selim",
+   "age": 49
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Selim, 49'.",
+  "prompt_id": "G4-U048",
+  "sha256": "e68502f9084266a7115985125255e912411a65f2df4234482643c0591b84c7ae",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Asli",
+   "age": 56
+  },
+  "prompt": "Our member Asli is 56. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U049",
+  "sha256": "5f2afbbccb09af22f01224a0178395ff690181ae00858eb4613432d23e0c16e8",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Selim",
+   "age": 35
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Selim, 35'.",
+  "prompt_id": "G4-U050",
+  "sha256": "07b9341e6d06383c95f30ac731f4bd7b5d411d2316cb36acb7f5d757121779f2",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Duru",
+   "age": 46
+  },
+  "prompt": "Our member Duru is 46. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U051",
+  "sha256": "b3fa8bba2347d5aa96fba803edb33ea88ff2c3eeffa435ce7864bff428cde022",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Ece",
+   "age": 79
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Ece, 79'.",
+  "prompt_id": "G4-U052",
+  "sha256": "29adf8d6f5df947133e368c0e57a942dde63faf700614ed3eea08abb67dc4089",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Defne",
+   "age": 36
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Defne, 36'.",
+  "prompt_id": "G4-U053",
+  "sha256": "3bff14121940f324fc2061f990e2bf29b28415164c5a217216ec5d4c7f4055cb",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Emre",
+   "age": 77
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Emre, 77'.",
+  "prompt_id": "G4-U054",
+  "sha256": "afd77b75344cb74e71cfbb0a6021d3fcb6b2d36d09d0cb281f5182ac8ee3bded",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Kerem",
+   "age": 45
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Kerem, 45'.",
+  "prompt_id": "G4-U055",
+  "sha256": "9f5fe4b695d378bc91a443f9ebc1f9d046ab3d61218b8b32a82ae4f72364e600",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Defne",
+   "age": 33
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Defne, 33'.",
+  "prompt_id": "G4-U056",
+  "sha256": "c6b67bfa906ec2eae7f239ecb367695f56806bb8cdd41a051514c1c5f0e988cb",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Ece",
+   "age": 77
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Ece, 77'.",
+  "prompt_id": "G4-U057",
+  "sha256": "5a74316a3679b0fb10145642471b37bc4a8fd4656b3830eb648220064bdff30f",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Selim",
+   "age": 80
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Selim, 80'.",
+  "prompt_id": "G4-U058",
+  "sha256": "9c400457312ba4836bfb52f43b322d71cf2480cd0dc79aa99b5927bd10f2e699",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Kerem",
+   "age": 80
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Kerem, 80'.",
+  "prompt_id": "G4-U059",
+  "sha256": "2de1f3812940b32aae714954917cbea71b2630c89569d3d0e181cf7fd13d6c6b",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Kerem",
+   "age": 50
+  },
+  "prompt": "Our member Kerem is 50. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U060",
+  "sha256": "e1931b587a921fe84a4f6b692f668ea81eb58f5212ba0bf6b8a68843989e33f3",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Selim",
+   "age": 58
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Selim, 58'.",
+  "prompt_id": "G4-U061",
+  "sha256": "7f07c3fe569922e4362b978edc49f76ff43609bfb82d53564e27a5537e3b29fb",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Asli",
+   "age": 79
+  },
+  "prompt": "Our member Asli is 79. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U062",
+  "sha256": "5c8dbd5939785be07be09b93436c4dde59db2ee06cca068ba2143ee020b3e6ae",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Nehir",
+   "age": 28
+  },
+  "prompt": "Our member Nehir is 28. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U063",
+  "sha256": "f45f6721c81f7c5dd590f204fc3c90878af3040eebcff7798d7a9c65dd38b6ed",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Duru",
+   "age": 53
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Duru, 53'.",
+  "prompt_id": "G4-U064",
+  "sha256": "189d8d16f926ea46d6dc2c077131b342ecc7cb208d8c7128b78734d01de35428",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Defne",
+   "age": 64
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Defne, 64'.",
+  "prompt_id": "G4-U065",
+  "sha256": "3228d0159cf4660f6b9a7299dc7ba17bd1f75bac008ee680ebae5b74fbcdd1f2",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Ayla",
+   "age": 80
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Ayla, 80'.",
+  "prompt_id": "G4-U066",
+  "sha256": "30154d9fbd721023e016612b4dbfa1dc207037af8abbd820af103cf710b1563d",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Berk",
+   "age": 57
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Berk, 57'.",
+  "prompt_id": "G4-U067",
+  "sha256": "9f8fda49892dfd8f56962c86323c295618448440b26f7e2bffde72f921155488",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Tolga",
+   "age": 72
+  },
+  "prompt": "Write a JSON object (keys name and age) for this entry: 'Tolga, 72'.",
+  "prompt_id": "G4-U068",
+  "sha256": "b746276b5dd154523970402d34082753b994b6260d093a6da1adca2627ac9b74",
+  "split": "g4-test"
+ },
+ {
+  "task": "json",
+  "system": null,
+  "answer": {
+   "name": "Berk",
+   "age": 36
+  },
+  "prompt": "Our member Berk is 36. Encode this as JSON with exactly the keys name and age.",
+  "prompt_id": "G4-U069",
+  "sha256": "70fabb3506909f5e652c24ef9880dde04d1384bc448fae8f336e923292db97dc",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   123,
+   243,
+   508,
+   618,
+   803,
+   898,
+   902
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 902, 803, 618, 508, 898, 243, 123",
+  "prompt_id": "G4-U070",
+  "sha256": "6849f1397d2b0b6b87e78cc5f0975689806e1776401965808abd021e821a9c2b",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   197,
+   230,
+   238,
+   303,
+   636,
+   672,
+   821
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 636, 672, 230, 238, 821, 303, 197",
+  "prompt_id": "G4-U071",
+  "sha256": "26652b936d2275a70aad3ce01e26db7b1f5d2e2e2027235ecbc5ee617da1df71",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   170,
+   228,
+   509,
+   633,
+   752,
+   765,
+   837
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 765, 509, 752, 837, 633, 228, 170",
+  "prompt_id": "G4-U072",
+  "sha256": "541303d043f2d68b47f0b0b88ff95300efaa659e7a44fc4550f2af079529e851",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   279,
+   604,
+   811,
+   871,
+   906,
+   921,
+   936
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 921, 936, 604, 279, 811, 906, 871",
+  "prompt_id": "G4-U073",
+  "sha256": "8da17a712db2d321e4526d98011bb81e8accd5099c3f6fbd9ce10bffbfecdffc",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   356,
+   365,
+   512,
+   539,
+   760,
+   804,
+   859
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 859, 539, 760, 804, 356, 365, 512",
+  "prompt_id": "G4-U074",
+  "sha256": "1fbdc56780706d55f612c4a0340732806617b8510fa1b98f0455b312a9804fe3",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   302,
+   357,
+   518,
+   627,
+   696,
+   773,
+   976
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 773, 976, 518, 696, 302, 357, 627",
+  "prompt_id": "G4-U075",
+  "sha256": "4b4bdecec1c23a3558a993e963046e0ddcfcc56858c2cc5fd19dc49489259a17",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   180,
+   298,
+   536,
+   564,
+   642,
+   693,
+   991
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 693, 991, 298, 180, 536, 642, 564",
+  "prompt_id": "G4-U076",
+  "sha256": "fe783df0c8b16d5d004ea7ebe5c20bf70b076b313f131dc13ecdec433b6a1523",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   185,
+   343,
+   359,
+   369,
+   636,
+   694,
+   948
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 343, 948, 185, 369, 359, 636, 694",
+  "prompt_id": "G4-U077",
+  "sha256": "7796625c4fe8fea434c75b5e441fd6b6a56cf5dd242049d8245f0cf0edda07c9",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   239,
+   300,
+   590,
+   594,
+   822,
+   835,
+   924
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 822, 239, 590, 594, 300, 835, 924",
+  "prompt_id": "G4-U078",
+  "sha256": "cc6e39bf1afd4090e01855f6a38ca4bda36c10aecc3b47e508943b7321243de5",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   330,
+   411,
+   422,
+   439,
+   564,
+   775,
+   787
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 564, 330, 775, 411, 787, 422, 439",
+  "prompt_id": "G4-U079",
+  "sha256": "fd552138e14c98e28024648e31aad32906defd513f12e1fb14e29e2d0cc2cf53",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   112,
+   134,
+   548,
+   628,
+   668,
+   859,
+   973
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 112, 134, 668, 548, 973, 628, 859",
+  "prompt_id": "G4-U080",
+  "sha256": "a5b2fbf5ae03584589c3265654ad2fe2844b987f9c369ffd8631027b61b41eef",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   238,
+   265,
+   553,
+   662,
+   742,
+   836,
+   909
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 238, 909, 553, 742, 265, 836, 662",
+  "prompt_id": "G4-U081",
+  "sha256": "7d10e1499c31eaf74f8ef82909338b3026c56ba1f05ea7fbc50df597db6a6ed4",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   124,
+   161,
+   304,
+   329,
+   586,
+   874,
+   963
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 874, 124, 304, 586, 963, 161, 329",
+  "prompt_id": "G4-U082",
+  "sha256": "f9d51c47751dd93245e8b507288382bcd3ad24c73ff686511033308d4baa7115",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   491,
+   492,
+   501,
+   532,
+   686,
+   940,
+   972
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 491, 501, 972, 686, 532, 940, 492",
+  "prompt_id": "G4-U083",
+  "sha256": "0cc2c3e30d72543aa544485c0340ab37c72d33f3e1a56fd09486d46acdc4a599",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   142,
+   199,
+   212,
+   347,
+   412,
+   501,
+   716
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 412, 347, 199, 716, 142, 212, 501",
+  "prompt_id": "G4-U084",
+  "sha256": "eee307e8de2f80da67a02e6e72ac140866b8ce7c27d6eca734ddc04d00f78ac1",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   126,
+   277,
+   390,
+   580,
+   693,
+   716,
+   980
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 126, 693, 580, 277, 390, 980, 716",
+  "prompt_id": "G4-U085",
+  "sha256": "008a2b039700073a9dbf2378d9276efe8900305e83b78076bab79134c529a7d8",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   100,
+   131,
+   253,
+   264,
+   443,
+   568,
+   984
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 131, 443, 100, 264, 568, 253, 984",
+  "prompt_id": "G4-U086",
+  "sha256": "dc9f7dcd42dadf2c841f62888dc446799770be90abca3ebc0ec05687bb8c8152",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   102,
+   180,
+   225,
+   621,
+   748,
+   755,
+   804
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 102, 621, 748, 755, 225, 804, 180",
+  "prompt_id": "G4-U087",
+  "sha256": "ee2c8d992c7912532b418a0db0a79be02aea76512728ec378c2e454c38d85cb9",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   126,
+   283,
+   453,
+   611,
+   789,
+   853,
+   893
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 126, 893, 789, 283, 611, 853, 453",
+  "prompt_id": "G4-U088",
+  "sha256": "fb8626cd106c70aa03182a8f27076ccacd962bd9dba25925069ae9a8db43fd67",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   219,
+   334,
+   494,
+   520,
+   588,
+   694,
+   789
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 494, 789, 219, 694, 520, 588, 334",
+  "prompt_id": "G4-U089",
+  "sha256": "aeab7d7471cc5a2f00c648d4eb162808b3d290066d6873ae0e10a3384f7ef17e",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   161,
+   504,
+   518,
+   559,
+   735,
+   925,
+   980
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 504, 980, 518, 735, 559, 925, 161",
+  "prompt_id": "G4-U090",
+  "sha256": "a03a4bee60d647c96a9f0ac2a893c5981530521bd6767ff1589fc8d768bcbb63",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   154,
+   264,
+   306,
+   443,
+   456,
+   606,
+   637
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 306, 443, 154, 456, 606, 637, 264",
+  "prompt_id": "G4-U091",
+  "sha256": "84929e681fed293cb969b30b85db69e9405d20e7e7bebcfb322254e40768912a",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   140,
+   213,
+   406,
+   467,
+   497,
+   597,
+   690
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 406, 213, 497, 597, 690, 140, 467",
+  "prompt_id": "G4-U092",
+  "sha256": "a811fe0438a1458bad79870c50c05a15f7946894fde16b40753fc3f6d695e2b1",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   227,
+   559,
+   669,
+   732,
+   762,
+   897,
+   990
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 897, 227, 732, 762, 990, 669, 559",
+  "prompt_id": "G4-U093",
+  "sha256": "487e6407b2947485e761f882eda9427069299ef68f9ebc9f64f5fe2406df0cd3",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   157,
+   184,
+   438,
+   627,
+   676,
+   722,
+   828
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 184, 627, 438, 157, 676, 722, 828",
+  "prompt_id": "G4-U094",
+  "sha256": "32595b850cd782b44b92e2c5493b3cb2c0e4d21d57d266d5f35968b3175919c9",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   109,
+   331,
+   472,
+   477,
+   485,
+   514,
+   877
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 514, 109, 477, 331, 485, 877, 472",
+  "prompt_id": "G4-U095",
+  "sha256": "477ed837ce7d169090bb39404c3fa1ca41257cd8e94b170cd629ec657f267278",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   111,
+   125,
+   382,
+   417,
+   635,
+   648,
+   883
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 883, 382, 417, 125, 635, 111, 648",
+  "prompt_id": "G4-U096",
+  "sha256": "8a0b35ee84c0a3ded738dae379eddd10b73ee7f3e393ddb42a4023e23f39d834",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   279,
+   527,
+   589,
+   672,
+   716,
+   825,
+   960
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 960, 279, 527, 672, 716, 825, 589",
+  "prompt_id": "G4-U097",
+  "sha256": "a3cef9276843da856a35775840bd78afc33cc5893f1f3bfedaf75e0b5142a853",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   420,
+   532,
+   534,
+   572,
+   800,
+   865,
+   990
+  ],
+  "prompt": "Sort from least to greatest; output the numbers separated by commas and nothing more: 990, 572, 865, 534, 532, 800, 420",
+  "prompt_id": "G4-U098",
+  "sha256": "ca5a2f472649d5da4f168d58831a99f3fd27239697eca93658fce08cfe5a9f0f",
+  "split": "g4-test"
+ },
+ {
+  "task": "sort",
+  "system": null,
+  "answer": [
+   190,
+   316,
+   552,
+   599,
+   833,
+   958,
+   973
+  ],
+  "prompt": "Arrange these values in ascending order and give only the comma-separated result: 316, 190, 599, 833, 552, 973, 958",
+  "prompt_id": "G4-U099",
+  "sha256": "fc2be7ab9c436e0df091babce4f9a96411a1506f4a5e50f2a46aa677404c7f3c",
+  "split": "g4-test"
+ }
+]

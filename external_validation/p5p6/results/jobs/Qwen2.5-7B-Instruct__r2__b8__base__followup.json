@@ -1,0 +1,249 @@
+{
+  "batches": [
+    {
+      "allocated_gib": 14.245511054992676,
+      "batch_ttft_seconds": 0.06484944699332118,
+      "end_to_end_seconds": 0.615326172002824,
+      "generated_tokens": 92,
+      "generation_seconds": 0.613697487002355,
+      "input_tokens": 484,
+      "n": 8,
+      "peak_allocated_gib": 14.36284875869751,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    },
+    {
+      "allocated_gib": 14.245511054992676,
+      "batch_ttft_seconds": 0.06419628999719862,
+      "end_to_end_seconds": 0.7068165870005032,
+      "generated_tokens": 246,
+      "generation_seconds": 0.7049737369961804,
+      "input_tokens": 593,
+      "n": 8,
+      "peak_allocated_gib": 14.36284875869751,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    },
+    {
+      "allocated_gib": 14.245501518249512,
+      "batch_ttft_seconds": 0.030042928003240377,
+      "end_to_end_seconds": 0.46064510199357755,
+      "generated_tokens": 38,
+      "generation_seconds": 0.4593817919958383,
+      "input_tokens": 199,
+      "n": 4,
+      "peak_allocated_gib": 14.292343139648438,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    }
+  ],
+  "job": {
+    "batch_size": 8,
+    "condition": "base",
+    "model": "Qwen2.5-7B-Instruct",
+    "rep": 2,
+    "split": "followup"
+  },
+  "rows": [
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "followup-classify-00",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 29,
+      "id": "followup-structured-02",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-16-96\",\n  \"total\": 256\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "followup-arith-02",
+      "input_tokens": 47,
+      "output": "255",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "followup-classify-02",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "followup-classify-01",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "followup-classify-03",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "followup-json-02",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Mina\",\n  \"age\": 50\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 22,
+      "id": "followup-json-03",
+      "input_tokens": 57,
+      "output": "```json\n{\n  \"name\": \"Leo\",\n  \"age\": 38\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "followup-structured-00",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-47-42\",\n  \"total\": 1914\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "followup-structured-01",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-73-82\",\n  \"total\": 5946\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "followup-sort-00",
+      "input_tokens": 75,
+      "output": "69, 114, 116, 181, 458, 461, 471",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 32,
+      "id": "followup-sort-01",
+      "input_tokens": 74,
+      "output": "89, 69, 129, 130, 236, 345, 294",
+      "strict_correct": false,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "followup-sort-02",
+      "input_tokens": 76,
+      "output": "182, 257, 265, 271, 354, 372, 390",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "followup-json-00",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Nora\",\n  \"age\": 39\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "followup-structured-03",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-37-33\",\n  \"total\": 1221\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "followup-sort-03",
+      "input_tokens": 76,
+      "output": "159, 170, 211, 216, 296, 331, 489",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "followup-arith-00",
+      "input_tokens": 47,
+      "output": "5936",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "followup-arith-01",
+      "input_tokens": 47,
+      "output": "2452",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "followup-json-01",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Omar\",\n  \"age\": 74\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "followup-arith-03",
+      "input_tokens": 47,
+      "output": "2474",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    }
+  ]
+}

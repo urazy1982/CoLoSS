@@ -1,0 +1,249 @@
+{
+  "batches": [
+    {
+      "allocated_gib": 2.889235496520996,
+      "batch_ttft_seconds": 0.038897169011761434,
+      "end_to_end_seconds": 1.1309224349970464,
+      "generated_tokens": 143,
+      "generation_seconds": 1.129269834011211,
+      "input_tokens": 484,
+      "n": 8,
+      "peak_allocated_gib": 2.9452996253967285,
+      "peak_reserved_gib": 3.255859375,
+      "reserved_gib": 3.255859375
+    },
+    {
+      "allocated_gib": 2.8892340660095215,
+      "batch_ttft_seconds": 0.023831170998164453,
+      "end_to_end_seconds": 0.7419557149987668,
+      "generated_tokens": 260,
+      "generation_seconds": 0.7403301550075412,
+      "input_tokens": 593,
+      "n": 8,
+      "peak_allocated_gib": 2.9452996253967285,
+      "peak_reserved_gib": 3.255859375,
+      "reserved_gib": 3.255859375
+    },
+    {
+      "allocated_gib": 2.8892250061035156,
+      "batch_ttft_seconds": 0.017285406007431448,
+      "end_to_end_seconds": 1.0970986939937575,
+      "generated_tokens": 215,
+      "generation_seconds": 1.0958947549952427,
+      "input_tokens": 199,
+      "n": 4,
+      "peak_allocated_gib": 2.913214683532715,
+      "peak_reserved_gib": 3.255859375,
+      "reserved_gib": 3.255859375
+    }
+  ],
+  "job": {
+    "batch_size": 8,
+    "condition": "base",
+    "model": "Qwen2.5-1.5B-Instruct",
+    "rep": 0,
+    "split": "followup"
+  },
+  "rows": [
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "followup-classify-00",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "followup-structured-02",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-16-96\",\n  \"total\": 1536\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 64,
+      "id": "followup-arith-02",
+      "input_tokens": 47,
+      "output": "To solve this problem, we need to follow the order of operations (PEMDAS/BODMAS), which stands for Parentheses/Brackets, Exponents/Orders, Multiplication and Division (from left to right), Addition and Subtraction (from left to right).\n\nGiven expression: \\(66 + 1",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": true
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "followup-classify-02",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": false,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "followup-classify-01",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": false,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "followup-classify-03",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": false,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "followup-json-02",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Mina\",\n  \"age\": 50\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 18,
+      "id": "followup-json-03",
+      "input_tokens": 57,
+      "output": "{\n  \"name\": \"Leo\",\n  \"age\": 38\n}",
+      "strict_correct": true,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "followup-structured-00",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-47-42\",\n  \"total\": 1986\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "followup-structured-01",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-73-82\",\n  \"total\": 5966\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 42,
+      "id": "followup-sort-00",
+      "input_tokens": 75,
+      "output": "The sorted integers in ascending order are: 69, 114, 181, 116, 458, 461, 471",
+      "strict_correct": false,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 41,
+      "id": "followup-sort-01",
+      "input_tokens": 74,
+      "output": "The sorted integers in ascending order are: 69, 89, 129, 130, 236, 345, 294",
+      "strict_correct": false,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "followup-sort-02",
+      "input_tokens": 76,
+      "output": "182, 257, 265, 271, 354, 372, 390",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 19,
+      "id": "followup-json-00",
+      "input_tokens": 58,
+      "output": "{\n  \"name\": \"Nora\",\n  \"age\": 39\n}",
+      "strict_correct": true,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "followup-structured-03",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-37-33\",\n  \"total\": 1221\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "followup-sort-03",
+      "input_tokens": 76,
+      "output": "159, 170, 211, 216, 296, 331, 489",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 64,
+      "id": "followup-arith-00",
+      "input_tokens": 47,
+      "output": "To solve this problem, we need to follow the order of operations, which is often remembered by the acronym PEMDAS (Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)).\n\nGiven expression: \\(12 + 88 \\times",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": true
+    },
+    {
+      "empty": false,
+      "generated_tokens": 64,
+      "id": "followup-arith-01",
+      "input_tokens": 47,
+      "output": "To solve this problem, we need to follow the order of operations (PEMDAS/BODMAS), which stands for Parentheses/Brackets, Exponents/Orders, Multiplication and Division (from left to right), Addition and Subtraction (from left to right).\n\nGiven expression: \\(71 + 7",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": true
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "followup-json-01",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Omar\",\n  \"age\": 74\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 64,
+      "id": "followup-arith-03",
+      "input_tokens": 47,
+      "output": "To solve this problem, we need to follow the order of operations (PEMDAS/BODMAS), which stands for Parentheses/Brackets, Exponents/Orders, Multiplication and Division (from left to right), Addition and Subtraction (from left to right).\n\nGiven expression: \\(34 + 8",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": true
+    }
+  ]
+}

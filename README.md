@@ -155,7 +155,3 @@ Code is released under the MIT licence and data (prompt banks, generations, anal
 ## Funding
 
 This work was financially supported by UAYTECH Corporation, which also provided the GPU workstation.
-
-## Development note
-
-The author designed and ran all experiments. AI assistants (Anthropic Claude, OpenAI ChatGPT) were used under the author's direction only for partial code validation and audit checks.

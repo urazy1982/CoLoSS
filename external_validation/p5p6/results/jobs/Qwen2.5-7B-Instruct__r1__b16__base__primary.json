@@ -1,0 +1,1097 @@
+{
+  "batches": [
+    {
+      "allocated_gib": 14.245527267456055,
+      "batch_ttft_seconds": 0.10816032900766004,
+      "end_to_end_seconds": 0.7861817960074404,
+      "generated_tokens": 294,
+      "generation_seconds": 0.7832961500098463,
+      "input_tokens": 1023,
+      "n": 16,
+      "peak_allocated_gib": 14.496953964233398,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    },
+    {
+      "allocated_gib": 14.245527267456055,
+      "batch_ttft_seconds": 0.1073396470019361,
+      "end_to_end_seconds": 0.8090544089936884,
+      "generated_tokens": 362,
+      "generation_seconds": 0.8065020780049963,
+      "input_tokens": 1000,
+      "n": 16,
+      "peak_allocated_gib": 14.496953964233398,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    },
+    {
+      "allocated_gib": 14.245527267456055,
+      "batch_ttft_seconds": 0.11317519498697948,
+      "end_to_end_seconds": 0.7440810700063594,
+      "generated_tokens": 254,
+      "generation_seconds": 0.7407020049868152,
+      "input_tokens": 977,
+      "n": 16,
+      "peak_allocated_gib": 14.496953964233398,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    },
+    {
+      "allocated_gib": 14.245527267456055,
+      "batch_ttft_seconds": 0.11315511899010744,
+      "end_to_end_seconds": 0.8813511359912809,
+      "generated_tokens": 310,
+      "generation_seconds": 0.8782532729965169,
+      "input_tokens": 1054,
+      "n": 16,
+      "peak_allocated_gib": 14.496953964233398,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    },
+    {
+      "allocated_gib": 14.245527267456055,
+      "batch_ttft_seconds": 0.12231299599807244,
+      "end_to_end_seconds": 0.8563720989914145,
+      "generated_tokens": 293,
+      "generation_seconds": 0.8534305759967538,
+      "input_tokens": 1018,
+      "n": 16,
+      "peak_allocated_gib": 14.496953964233398,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    },
+    {
+      "allocated_gib": 14.245527267456055,
+      "batch_ttft_seconds": 0.1229937659954885,
+      "end_to_end_seconds": 0.8557916239951737,
+      "generated_tokens": 338,
+      "generation_seconds": 0.852822440007003,
+      "input_tokens": 1044,
+      "n": 16,
+      "peak_allocated_gib": 14.496953964233398,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    },
+    {
+      "allocated_gib": 14.245502948760986,
+      "batch_ttft_seconds": 0.04447012000309769,
+      "end_to_end_seconds": 0.7063941679953132,
+      "generated_tokens": 61,
+      "generation_seconds": 0.7048926170100458,
+      "input_tokens": 254,
+      "n": 4,
+      "peak_allocated_gib": 14.303215503692627,
+      "peak_reserved_gib": 14.748046875,
+      "reserved_gib": 14.748046875
+    }
+  ],
+  "job": {
+    "batch_size": 16,
+    "condition": "base",
+    "model": "Qwen2.5-7B-Instruct",
+    "rep": 1,
+    "split": "primary"
+  },
+  "rows": [
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "primary-classify-03",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-13",
+      "input_tokens": 47,
+      "output": "3911",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-14",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Emil\",\n  \"age\": 91\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "primary-sort-05",
+      "input_tokens": 76,
+      "output": "128, 179, 197, 211, 214, 374, 379",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-08",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-10",
+      "input_tokens": 47,
+      "output": "5368",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-16",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-24-83\",\n  \"total\": 1992\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-12",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-91-78\",\n  \"total\": 6978\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-01",
+      "input_tokens": 47,
+      "output": "4910",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-13",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-10",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-93-46\",\n  \"total\": 4122\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 32,
+      "id": "primary-sort-09",
+      "input_tokens": 74,
+      "output": "26, 51, 146, 275, 320, 338, 403",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 22,
+      "id": "primary-json-01",
+      "input_tokens": 57,
+      "output": "```json\n{\n  \"name\": \"Leo\",\n  \"age\": 24\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "primary-sort-07",
+      "input_tokens": 75,
+      "output": "68, 216, 320, 378, 401, 402, 493",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-16",
+      "input_tokens": 47,
+      "output": "4609",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-02",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-87-70\",\n  \"total\": 6090\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "primary-sort-13",
+      "input_tokens": 76,
+      "output": "123, 325, 402, 408, 412, 432, 447",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-arith-09",
+      "input_tokens": 47,
+      "output": "802",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "primary-classify-12",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "primary-sort-16",
+      "input_tokens": 75,
+      "output": "40, 177, 209, 238, 378, 445, 464",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "primary-sort-02",
+      "input_tokens": 75,
+      "output": "55, 103, 158, 239, 259, 283, 469",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 27,
+      "id": "primary-arith-12",
+      "input_tokens": 47,
+      "output": "47 + 18 × 78 = 47 + 1404 = 1451",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 29,
+      "id": "primary-structured-08",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-18-39\",\n  \"total\": 684\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "primary-sort-04",
+      "input_tokens": 75,
+      "output": "29, 107, 136, 340, 357, 371, 456",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-18",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Ivo\",\n  \"age\": 68\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 32,
+      "id": "primary-sort-08",
+      "input_tokens": 74,
+      "output": "56, 80, 102, 118, 131, 335, 415",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-05",
+      "input_tokens": 47,
+      "output": "3574",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 22,
+      "id": "primary-json-10",
+      "input_tokens": 57,
+      "output": "```json\n{\n  \"name\": \"Ada\",\n  \"age\": 31\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-01",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-52-39\",\n  \"total\": 2028\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 27,
+      "id": "primary-arith-08",
+      "input_tokens": 47,
+      "output": "14 + 16 × 84 = 14 + 1344 = 1358",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-12",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Ivo\",\n  \"age\": 29\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-06",
+      "input_tokens": 47,
+      "output": "2181",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-06",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Ivo\",\n  \"age\": 95\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-05",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-06",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-37-49\",\n  \"total\": 1713\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "primary-classify-16",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-04",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-16",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Omar\",\n  \"age\": 53\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-19",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-55-95\",\n  \"total\": 5225\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-18",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-41-97\",\n  \"total\": 3977\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-11",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Lina\",\n  \"age\": 30\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 31,
+      "id": "primary-sort-19",
+      "input_tokens": 73,
+      "output": "26, 61, 81, 159, 160, 344, 371",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-11",
+      "input_tokens": 47,
+      "output": "5248",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-02",
+      "input_tokens": 47,
+      "output": "3588",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-09",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-95-41\",\n  \"total\": 3855\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-14",
+      "input_tokens": 47,
+      "output": "1538",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-arith-04",
+      "input_tokens": 47,
+      "output": "820",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-03",
+      "input_tokens": 47,
+      "output": "1272",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "primary-sort-14",
+      "input_tokens": 75,
+      "output": "48, 356, 371, 397, 440, 455, 482",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-00",
+      "input_tokens": 47,
+      "output": "3421",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-05",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Lina\",\n  \"age\": 70\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-15",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-18",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-14",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-75-50\",\n  \"total\": 3750\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-03",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-44-72\",\n  \"total\": 3168\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 32,
+      "id": "primary-sort-10",
+      "input_tokens": 74,
+      "output": "69, 82, 175, 215, 289, 292, 431",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-08",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Mina\",\n  \"age\": 37\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-09",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Omar\",\n  \"age\": 66\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 25,
+      "id": "primary-sort-12",
+      "input_tokens": 73,
+      "output": "35,77,90,114,143,254,302",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-14",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": false,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-11",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": false,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "primary-sort-00",
+      "input_tokens": 76,
+      "output": "119, 198, 241, 319, 351, 485, 129",
+      "strict_correct": false,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 32,
+      "id": "primary-sort-18",
+      "input_tokens": 74,
+      "output": "26, 94, 174, 206, 272, 310, 356",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-10",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": false,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "primary-classify-01",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-04",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-55-58\",\n  \"total\": 3190\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-00",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-64-20\",\n  \"total\": 1280\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-13",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-57-94\",\n  \"total\": 5258\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 22,
+      "id": "primary-json-02",
+      "input_tokens": 57,
+      "output": "```json\n{\n  \"name\": \"Leo\",\n  \"age\": 19\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "primary-classify-09",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-13",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Mina\",\n  \"age\": 32\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "primary-classify-02",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-07",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-62-53\",\n  \"total\": 3276\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 22,
+      "id": "primary-json-00",
+      "input_tokens": 57,
+      "output": "```json\n{\n  \"name\": \"Ada\",\n  \"age\": 48\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-15",
+      "input_tokens": 47,
+      "output": "4739",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-19",
+      "input_tokens": 47,
+      "output": "1975",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-17",
+      "input_tokens": 47,
+      "output": "8312",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-07",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Omar\",\n  \"age\": 34\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-11",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-19-76\",\n  \"total\": 1444\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 32,
+      "id": "primary-sort-03",
+      "input_tokens": 74,
+      "output": "72, 81, 121, 165, 324, 486, 292",
+      "strict_correct": false,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-17",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-52-64\",\n  \"total\": 3328\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-03",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Emil\",\n  \"age\": 28\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-15",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-83-86\",\n  \"total\": 7162\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "primary-sort-01",
+      "input_tokens": 76,
+      "output": "147, 264, 317, 344, 377, 422, 443",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-07",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": false,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 22,
+      "id": "primary-json-04",
+      "input_tokens": 57,
+      "output": "```json\n{\n  \"name\": \"Leo\",\n  \"age\": 67\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-19",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Mina\",\n  \"age\": 42\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-19",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "primary-sort-17",
+      "input_tokens": 75,
+      "output": "69, 157, 243, 253, 280, 424, 444",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 6,
+      "id": "primary-arith-07",
+      "input_tokens": 47,
+      "output": "10437",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 30,
+      "id": "primary-structured-05",
+      "input_tokens": 78,
+      "output": "```json\n{\n  \"label\": \"item-93-75\",\n  \"total\": 6975\n}\n```",
+      "strict_correct": false,
+      "task": "structured",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 23,
+      "id": "primary-json-17",
+      "input_tokens": 58,
+      "output": "```json\n{\n  \"name\": \"Lina\",\n  \"age\": 46\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-17",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "primary-sort-11",
+      "input_tokens": 75,
+      "output": "74, 162, 195, 207, 286, 366, 457",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 34,
+      "id": "primary-sort-15",
+      "input_tokens": 76,
+      "output": "162, 277, 332, 346, 355, 370, 496",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 5,
+      "id": "primary-arith-18",
+      "input_tokens": 47,
+      "output": "4732",
+      "strict_correct": false,
+      "task": "arith",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 2,
+      "id": "primary-classify-06",
+      "input_tokens": 61,
+      "output": "LIGHT",
+      "strict_correct": true,
+      "task": "classify",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 22,
+      "id": "primary-json-15",
+      "input_tokens": 57,
+      "output": "```json\n{\n  \"name\": \"Ada\",\n  \"age\": 14\n}\n```",
+      "strict_correct": false,
+      "task": "json",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 33,
+      "id": "primary-sort-06",
+      "input_tokens": 75,
+      "output": "36, 111, 225, 295, 310, 385, 464",
+      "strict_correct": true,
+      "task": "sort",
+      "truncated": false
+    },
+    {
+      "empty": false,
+      "generated_tokens": 4,
+      "id": "primary-classify-00",
+      "input_tokens": 61,
+      "output": "HEAVY",
+      "strict_correct": false,
+      "task": "classify",
+      "truncated": false
+    }
+  ]
+}

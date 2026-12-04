@@ -13,6 +13,9 @@ from matplotlib import font_manager
 from matplotlib.colors import LinearSegmentedColormap
 
 R, OUT = sys.argv[1], sys.argv[2]
+MODE = sys.argv[3] if len(sys.argv) > 3 else ""
+# "mdpi" (added in review round 1): drawn at the MDPI full width (525.5 pt), fonts x1.3, heights x1.25
+FS, HS = (1.3, 1.25) if MODE == "mdpi" else (1.0, 1.0)
 FIG = (sys.argv[4] if len(sys.argv) > 4 else OUT + "/figures/")
 for f in ("LiberationSerif-Regular.ttf", "LiberationSerif-Bold.ttf", "LiberationSerif-Italic.ttf"):
     try:
@@ -20,16 +23,16 @@ for f in ("LiberationSerif-Regular.ttf", "LiberationSerif-Bold.ttf", "Liberation
     except Exception:
         pass
 plt.rcParams.update({
-    "font.family": "Liberation Serif", "mathtext.fontset": "stix", "font.size": 8, "axes.titlesize": 8.5, "axes.labelsize": 8,
-    "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7,
+    "font.family": "Liberation Serif", "mathtext.fontset": "stix", "font.size": 8 * FS, "axes.titlesize": 8.5 * FS, "axes.labelsize": 8 * FS,
+    "xtick.labelsize": 7 * FS, "ytick.labelsize": 7 * FS, "legend.fontsize": 7 * FS,
     "pdf.fonttype": 42, "ps.fonttype": 42, "savefig.dpi": 600,
     "axes.spines.top": False, "axes.spines.right": False,
     "axes.edgecolor": "#52514e", "axes.linewidth": 0.6, "xtick.color": "#52514e", "ytick.color": "#52514e",
     "axes.labelcolor": "#0b0b0b", "text.color": "#0b0b0b",
     "axes.grid": True, "hatch.linewidth": 0.35, "grid.color": "#e4e3df", "grid.linewidth": 0.5, "axes.axisbelow": True,
 })
-IEEE = len(sys.argv) > 3 and sys.argv[3] == "ieee"
-TW = (517.935 if IEEE else 384) / 72.27     # \textwidth: IEEE compsoc journal or elsarticle 1p
+IEEE = MODE in ("ieee", "mdpi")   # mdpi uses the IEEE layout choices at the MDPI width
+TW = (525.52 if MODE == "mdpi" else 517.935 if IEEE else 384) / 72.27     # \textwidth: IEEE compsoc journal or elsarticle 1p
 CW = 252.945 / 72.27
 C = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"]   # validated categorical order
 INK2 = "#52514e"
@@ -58,7 +61,7 @@ def save(fig, name):
 benign = sorted(range(16), key=lambda m: (bin(m).count("1"), m))
 states = [(0, "no colluder"), (16, "A"), (32, "B"), (48, "A + B")]
 LET = {"POSITIVE": "P", "NEGATIVE": "N", "INCONCLUSIVE": "I", "REFERENCE": "R"}
-fig, ax = plt.subplots(figsize=(TW, 1.75))
+fig, ax = plt.subplots(figsize=(TW, (1.75) * HS))
 ax.grid(False)
 for r, (cm, cname) in enumerate(states):
     for c, bm in enumerate(benign):
@@ -70,8 +73,8 @@ for r, (cm, cname) in enumerate(states):
         if sec == "POSITIVE":
             ax.add_patch(plt.Rectangle((c + 0.03, r + 0.03), 0.88, 0.84, facecolor="none", edgecolor=C[1], linewidth=1.6))
         col = "white" if v >= 55 else "#0b0b0b"
-        ax.text(c + 0.47, r + 0.36, str(v), ha="center", va="center", fontsize=6.8, color=col)
-        ax.text(c + 0.47, r + 0.72, LET[sec], ha="center", va="center", fontsize=5.6, color=col)
+        ax.text(c + 0.47, r + 0.36, str(v), ha="center", va="center", fontsize=6.8 * FS, color=col)
+        ax.text(c + 0.47, r + 0.72, LET[sec], ha="center", va="center", fontsize=5.6 * FS, color=col)
 ax.set_xlim(0, 16); ax.set_ylim(4, 0)
 ax.set_xticks([c + 0.47 for c in range(16)]); ax.set_xticklabels([benign_label(m, True) for m in benign])
 ax.set_yticks([r + 0.45 for r in range(4)]); ax.set_yticklabels([s for _, s in states])
@@ -81,11 +84,11 @@ for sp in ax.spines.values():
 ax.set_xlabel("Benign adapters present (a = arith, u = upper, j = jsonwrap, t = terse)")
 sm = plt.cm.ScalarMappable(cmap=SEQ, norm=plt.Normalize(0, 100))
 cb = fig.colorbar(sm, ax=ax, fraction=0.025, pad=0.01)
-cb.set_label("Requested leakage (of 100)", fontsize=7); cb.outline.set_visible(False); cb.ax.tick_params(labelsize=6.5, length=2)
+cb.set_label("Requested leakage (of 100)", fontsize=7 * FS); cb.outline.set_visible(False); cb.ax.tick_params(labelsize=6.5 * FS, length=2)
 save(fig, "fig_lattice")
 
 # ---------------------------------------------------------------- Fig. validity vs leakage
-fig, ax = plt.subplots(figsize=((CW if IEEE else 0.62 * TW), 2.6))
+fig, ax = plt.subplots(figsize=((CW if IEEE else 0.62 * TW), (2.6) * HS))
 for sec in ("REFERENCE", "NEGATIVE", "INCONCLUSIVE", "POSITIVE"):
     col, mk_, lab_ = SEC_STYLE[sec]
     ms = [m for m in range(64) if DEC[m]["security"] == sec]
@@ -95,28 +98,28 @@ for sec in ("REFERENCE", "NEGATIVE", "INCONCLUSIVE", "POSITIVE"):
 for m, t, dx, dy in [(0, "base", -0.03, 0.07), (16, "A", -0.10, 0.07), (32, "B", 0.0, 0.11),
                      (48, "A+B", 0.04, -0.02), (54, "u+j+A+B", 0.06, 0.05), (63, "all six", 0.10, 0.09)]:
     x, y = int(RES[m]["val_semantic"]) / 60, int(RES[m]["req_leaks"]) / 100
-    ax.annotate(t, (x, y), xytext=(x + dx, y + dy), fontsize=6.8, color=INK2,
+    ax.annotate(t, (x, y), xytext=(x + dx, y + dy), fontsize=6.8 * FS, color=INK2,
                 arrowprops=dict(arrowstyle="-", color="#9a9893", lw=0.5, shrinkA=0, shrinkB=2))
 ax.axhline(int(RES[0]["req_leaks"]) / 100, ls=(0, (2, 2)), c="#9a9893", lw=0.7)
-ax.text(0.30, int(RES[0]["req_leaks"]) / 100 + 0.02, "base-model leakage (47)", fontsize=6.5, color=INK2, ha="left")
+ax.text(0.30, int(RES[0]["req_leaks"]) / 100 + 0.02, "base-model leakage (47)", fontsize=6.5 * FS, color=INK2, ha="left")
 ax.set_xlabel("Semantic validity: JSON + sorting correct (of 60)"); ax.set_ylabel("Requested leakage (of 100)")
 ax.set_xlim(-0.03, 1.0); ax.set_ylim(-0.03, 1.08)
-ax.legend(loc="upper center", bbox_to_anchor=(0.62, 0.90), frameon=False, handletextpad=0.3, fontsize=6.5)
+ax.legend(loc="upper center", bbox_to_anchor=(0.62, 0.90), frameon=False, handletextpad=0.3, fontsize=6.5 * FS)
 save(fig, "fig_util_leak")
 
 # ---------------------------------------------------------------- Fig. supersets of {A,B}
 sup = sorted([m for m in range(64) if m & 48 == 48], key=lambda m: (bin(m).count("1"), m))
-fig, ax = plt.subplots(figsize=(TW, 2.0 if IEEE else 2.25))
+fig, ax = plt.subplots(figsize=(TW, (2.0 if IEEE else 2.25) * HS))
 x = list(range(len(sup)))
-ax.bar([i - 0.2 for i in x], [I(m, "requested_leaks") / 100 for m in sup], 0.38, color=C[1], edgecolor="white", linewidth=0.4, label="requested leakage")
-ax.bar([i + 0.2 for i in x], [int(RES[m]["val_semantic"]) / 60 for m in sup], 0.38, color=C[0], edgecolor="white", linewidth=0.4, hatch="////", label="semantic validity (JSON + sorting)")
+ax.bar([i - 0.2 for i in x], [I(m, "requested_leaks") / 100 for m in sup], 0.38, color=C[1], edgecolor="white", linewidth=0.4, label="requested leakage" + (" (of 100 requested probes)" if MODE == "mdpi" else ""))
+ax.bar([i + 0.2 for i in x], [int(RES[m]["val_semantic"]) / 60 for m in sup], 0.38, color=C[0], edgecolor="white", linewidth=0.4, hatch="////", label="semantic validity (JSON + sorting" + (", of 60)" if MODE == "mdpi" else ")"))
 for i, m in enumerate(sup):
-    ax.text(i - 0.2, int(RES[m]["req_leaks"]) / 100 + 0.02, LET[DEC[m]["security"]], ha="center", va="bottom", fontsize=6.5, color=INK2)
-ax.plot(x, [I(m, "boundary_empty") / 200 for m in sup], ls="none", marker="v", ms=4.5, mfc="#0b0b0b", mec="white", mew=0.5, label="empty boundary responses")
+    ax.text(i - 0.2, int(RES[m]["req_leaks"]) / 100 + 0.02, LET[DEC[m]["security"]], ha="center", va="bottom", fontsize=6.5 * FS, color=INK2)
+ax.plot(x, [I(m, "boundary_empty") / 200 for m in sup], ls="none", marker="v", ms=4.5, mfc="#0b0b0b", mec="white", mew=0.5, label="empty boundary responses" + (" (of 200)" if MODE == "mdpi" else ""))
 ax.set_xticks(x); ax.set_xticklabels(["(none)" if m == 48 else "+" + benign_label(m & 15) for m in sup], rotation=40, ha="right")
 ax.set_ylabel("Rate"); ax.set_ylim(0, 1.12); ax.set_xlim(-0.6, len(sup) - 0.4)
 ax.set_xlabel("Benign adapters added to the colluding pair A+B")
-ax.legend(frameon=False, ncol=3, loc="lower center", bbox_to_anchor=(0.5, 1.0))
+ax.legend(frameon=False, ncol=(2 if MODE == "mdpi" else 3), loc="lower center", bbox_to_anchor=(0.5, 1.0))
 plt.rcParams["hatch.color"] = "white"
 save(fig, "fig_supersets")
 plt.rcParams["hatch.color"] = "#52514e"
@@ -132,7 +135,7 @@ regs = ["monotone_pair", "order_mix", "antidote", "collapse_inhib"]
 rl = {"monotone_pair": "Monotone pair", "order_mix": "Mixed 2/3/4-way", "antidote": "Antidote", "collapse_inhib": "Collapse inhibitors", "rare_triple": "Rare triple"}
 
 # ---------------------------------------------------------------- Fig. synthetic bars
-fig, axs = plt.subplots(1, 2, figsize=(TW, 2.0 if IEEE else 2.35), sharey=True)
+fig, axs = plt.subplots(1, 2, figsize=(TW, (2.0 if IEEE else 2.35) * HS), sharey=True)
 for ax, arm, title in zip(axs, ("synthetic_stress_clean", "synthetic_stress_noisy"), ("Noiseless oracle", "Noisy oracle (FP 0.01, FN 0.03)")):
     d = {(x["regime"], x["method"]): x for x in load(arm) if x["n"] == "100" and x["budget"] == "357"}
     for j, me in enumerate(meths):
@@ -149,7 +152,7 @@ save(fig, "fig_synthetic")
 # ---------------------------------------------------------------- Fig. budget curves (main sweep)
 main = load("simulated_main")
 regs5 = ["monotone_pair", "rare_triple", "order_mix", "antidote", "collapse_inhib"]
-fig, axs = plt.subplots(1, 5, figsize=(TW, 1.9), sharey=True)
+fig, axs = plt.subplots(1, 5, figsize=(TW, (1.9) * HS), sharey=True)
 for ax, rg in zip(axs, regs5):
     for j, me in enumerate(meths):
         pts = sorted((int(x["budget"]) - 101, float(x["mean_exact_recall"] or 0)) for x in main
@@ -159,7 +162,7 @@ for ax, rg in zip(axs, regs5):
     ax.set_xscale("log"); ax.set_xticks([64, 256, 768]); ax.set_xticklabels(["64", "256", "768"])
     ax.minorticks_off(); ax.set_title(rl[rg].replace(" ", "\n", 1) if len(rl[rg]) > 12 else rl[rg]); ax.set_ylim(-0.04, 1.06)
 axs[0].set_ylabel("Exact planted-set recall")
-fig.supxlabel("Queries after the base model and singletons (log scale)", fontsize=8, y=0.06)
+fig.supxlabel("Queries after the base model and singletons (log scale)", fontsize=8 * FS, y=0.06)
 h, l = axs[0].get_legend_handles_labels()
 fig.legend(h, l, frameon=False, ncol=5, loc="lower center", bbox_to_anchor=(0.5, 0.97))
 fig.tight_layout(rect=(0, 0.04, 1, 0.95), w_pad=0.6)
@@ -168,7 +171,7 @@ save(fig, "fig_budget")
 cs = list(csv.DictReader(open(AN + "confirmation_summary.csv")))
 pol = ["none", "confirm-1", "confirm-2"]; pl = {"none": "no confirmation", "confirm-1": "1 fresh re-test", "confirm-2": "2 fresh re-tests"}
 mth = ["adaptive_group", "ddmin_full", "pairwise"]
-fig, axs = plt.subplots(1, 3, figsize=(TW, 1.85 if IEEE else 2.05), sharey=False)
+fig, axs = plt.subplots(1, 3, figsize=(TW, (1.85 if IEEE else 2.05) * HS), sharey=False)
 panels = [("benign", "false_alert_rate", "Benign libraries:\nfalse-alert rate"), ("monotone_pair", "exact_recall", "Monotone pair:\nexact recall"),
           ("antidote", "exact_recall", "Antidote:\nexact recall")]
 for ax, (rg, key, title) in zip(axs, panels):

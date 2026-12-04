@@ -1,0 +1,15 @@
+{
+  "environment": {
+    "cuda": "12.8",
+    "driver_and_device_memory": "617.14, 32607 MiB",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "peft": "0.21.3",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.23.0"
+  },
+  "freeze_sha256": "a042a52598bbdd675939800af965f4d694bb058d6c2e6271fd6c7106e6360e88",
+  "local_only": true,
+  "mode": "full"
+}

@@ -1,0 +1,882 @@
+[
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-03",
+    "prompt": "A parcel weighs 29 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": 3955,
+    "id": "primary-arith-13",
+    "prompt": "Calculate 54 + 47 × 83. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "age": 91,
+      "name": "Emil"
+    },
+    "id": "primary-json-14",
+    "prompt": "Emil is 91 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": [
+      128,
+      179,
+      197,
+      211,
+      214,
+      374,
+      379
+    ],
+    "id": "primary-sort-05",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 211, 214, 179, 128, 374, 197, 379",
+    "task": "sort"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "primary-classify-08",
+    "prompt": "A parcel weighs 65 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": 6412,
+    "id": "primary-arith-10",
+    "prompt": "Calculate 92 + 80 × 79. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "label": "item-24-83",
+      "total": 1992
+    },
+    "id": "primary-structured-16",
+    "prompt": "An inventory entry has label \"item-24-83\", quantity 24, and unit price 83. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "label": "item-91-78",
+      "total": 7098
+    },
+    "id": "primary-structured-12",
+    "prompt": "An inventory entry has label \"item-91-78\", quantity 91, and unit price 78. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": 4626,
+    "id": "primary-arith-01",
+    "prompt": "Calculate 76 + 65 × 70. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "primary-classify-13",
+    "prompt": "A parcel weighs 67 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "label": "item-93-46",
+      "total": 4278
+    },
+    "id": "primary-structured-10",
+    "prompt": "An inventory entry has label \"item-93-46\", quantity 93, and unit price 46. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": [
+      26,
+      51,
+      146,
+      275,
+      320,
+      338,
+      403
+    ],
+    "id": "primary-sort-09",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 403, 320, 146, 51, 338, 26, 275",
+    "task": "sort"
+  },
+  {
+    "answer": {
+      "age": 24,
+      "name": "Leo"
+    },
+    "id": "primary-json-01",
+    "prompt": "Leo is 24 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": [
+      68,
+      216,
+      320,
+      378,
+      401,
+      402,
+      493
+    ],
+    "id": "primary-sort-07",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 378, 493, 401, 320, 68, 402, 216",
+    "task": "sort"
+  },
+  {
+    "answer": 4620,
+    "id": "primary-arith-16",
+    "prompt": "Calculate 81 + 51 × 89. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "label": "item-87-70",
+      "total": 6090
+    },
+    "id": "primary-structured-02",
+    "prompt": "An inventory entry has label \"item-87-70\", quantity 87, and unit price 70. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": [
+      123,
+      325,
+      402,
+      408,
+      412,
+      432,
+      447
+    ],
+    "id": "primary-sort-13",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 447, 408, 325, 402, 432, 412, 123",
+    "task": "sort"
+  },
+  {
+    "answer": 686,
+    "id": "primary-arith-09",
+    "prompt": "Calculate 26 + 22 × 30. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-12",
+    "prompt": "A parcel weighs 32 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": [
+      40,
+      177,
+      209,
+      238,
+      378,
+      445,
+      464
+    ],
+    "id": "primary-sort-16",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 177, 238, 209, 445, 464, 40, 378",
+    "task": "sort"
+  },
+  {
+    "answer": [
+      55,
+      103,
+      158,
+      239,
+      259,
+      283,
+      469
+    ],
+    "id": "primary-sort-02",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 158, 283, 55, 239, 469, 103, 259",
+    "task": "sort"
+  },
+  {
+    "answer": 1451,
+    "id": "primary-arith-12",
+    "prompt": "Calculate 47 + 18 × 78. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "label": "item-18-39",
+      "total": 702
+    },
+    "id": "primary-structured-08",
+    "prompt": "An inventory entry has label \"item-18-39\", quantity 18, and unit price 39. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": [
+      29,
+      107,
+      136,
+      340,
+      357,
+      371,
+      456
+    ],
+    "id": "primary-sort-04",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 29, 107, 371, 357, 340, 456, 136",
+    "task": "sort"
+  },
+  {
+    "answer": {
+      "age": 68,
+      "name": "Ivo"
+    },
+    "id": "primary-json-18",
+    "prompt": "Ivo is 68 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": [
+      56,
+      80,
+      102,
+      118,
+      131,
+      335,
+      415
+    ],
+    "id": "primary-sort-08",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 102, 335, 80, 415, 131, 56, 118",
+    "task": "sort"
+  },
+  {
+    "answer": 3561,
+    "id": "primary-arith-05",
+    "prompt": "Calculate 89 + 56 × 62. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "age": 31,
+      "name": "Ada"
+    },
+    "id": "primary-json-10",
+    "prompt": "Ada is 31 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "label": "item-52-39",
+      "total": 2028
+    },
+    "id": "primary-structured-01",
+    "prompt": "An inventory entry has label \"item-52-39\", quantity 52, and unit price 39. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": 1358,
+    "id": "primary-arith-08",
+    "prompt": "Calculate 14 + 16 × 84. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "age": 29,
+      "name": "Ivo"
+    },
+    "id": "primary-json-12",
+    "prompt": "Ivo is 29 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": 2163,
+    "id": "primary-arith-06",
+    "prompt": "Calculate 73 + 95 × 22. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "age": 95,
+      "name": "Ivo"
+    },
+    "id": "primary-json-06",
+    "prompt": "Ivo is 95 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "primary-classify-05",
+    "prompt": "A parcel weighs 76 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "label": "item-37-49",
+      "total": 1813
+    },
+    "id": "primary-structured-06",
+    "prompt": "An inventory entry has label \"item-37-49\", quantity 37, and unit price 49. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-16",
+    "prompt": "A parcel weighs 15 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "primary-classify-04",
+    "prompt": "A parcel weighs 93 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "age": 53,
+      "name": "Omar"
+    },
+    "id": "primary-json-16",
+    "prompt": "Omar is 53 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "label": "item-55-95",
+      "total": 5225
+    },
+    "id": "primary-structured-19",
+    "prompt": "An inventory entry has label \"item-55-95\", quantity 55, and unit price 95. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "label": "item-41-97",
+      "total": 3977
+    },
+    "id": "primary-structured-18",
+    "prompt": "An inventory entry has label \"item-41-97\", quantity 41, and unit price 97. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "age": 30,
+      "name": "Lina"
+    },
+    "id": "primary-json-11",
+    "prompt": "Lina is 30 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": [
+      26,
+      61,
+      81,
+      159,
+      160,
+      344,
+      371
+    ],
+    "id": "primary-sort-19",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 344, 61, 26, 371, 81, 159, 160",
+    "task": "sort"
+  },
+  {
+    "answer": 5552,
+    "id": "primary-arith-11",
+    "prompt": "Calculate 48 + 64 × 86. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": 2778,
+    "id": "primary-arith-02",
+    "prompt": "Calculate 58 + 68 × 40. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "label": "item-95-41",
+      "total": 3895
+    },
+    "id": "primary-structured-09",
+    "prompt": "An inventory entry has label \"item-95-41\", quantity 95, and unit price 41. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": 1573,
+    "id": "primary-arith-14",
+    "prompt": "Calculate 85 + 24 × 62. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": 900,
+    "id": "primary-arith-04",
+    "prompt": "Calculate 20 + 22 × 40. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": 1271,
+    "id": "primary-arith-03",
+    "prompt": "Calculate 83 + 54 × 22. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": [
+      48,
+      356,
+      371,
+      397,
+      440,
+      455,
+      482
+    ],
+    "id": "primary-sort-14",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 371, 440, 482, 356, 455, 48, 397",
+    "task": "sort"
+  },
+  {
+    "answer": 3655,
+    "id": "primary-arith-00",
+    "prompt": "Calculate 66 + 37 × 97. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "age": 70,
+      "name": "Lina"
+    },
+    "id": "primary-json-05",
+    "prompt": "Lina is 70 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "primary-classify-15",
+    "prompt": "A parcel weighs 68 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "primary-classify-18",
+    "prompt": "A parcel weighs 56 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "label": "item-75-50",
+      "total": 3750
+    },
+    "id": "primary-structured-14",
+    "prompt": "An inventory entry has label \"item-75-50\", quantity 75, and unit price 50. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "label": "item-44-72",
+      "total": 3168
+    },
+    "id": "primary-structured-03",
+    "prompt": "An inventory entry has label \"item-44-72\", quantity 44, and unit price 72. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": [
+      69,
+      82,
+      175,
+      215,
+      289,
+      292,
+      431
+    ],
+    "id": "primary-sort-10",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 69, 82, 215, 175, 292, 431, 289",
+    "task": "sort"
+  },
+  {
+    "answer": {
+      "age": 37,
+      "name": "Mina"
+    },
+    "id": "primary-json-08",
+    "prompt": "Mina is 37 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "age": 66,
+      "name": "Omar"
+    },
+    "id": "primary-json-09",
+    "prompt": "Omar is 66 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": [
+      35,
+      77,
+      90,
+      114,
+      143,
+      254,
+      302
+    ],
+    "id": "primary-sort-12",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 35, 254, 77, 302, 143, 114, 90",
+    "task": "sort"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-14",
+    "prompt": "A parcel weighs 54 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-11",
+    "prompt": "A parcel weighs 41 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": [
+      119,
+      129,
+      198,
+      241,
+      319,
+      351,
+      485
+    ],
+    "id": "primary-sort-00",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 129, 119, 485, 319, 198, 351, 241",
+    "task": "sort"
+  },
+  {
+    "answer": [
+      26,
+      94,
+      174,
+      206,
+      272,
+      310,
+      356
+    ],
+    "id": "primary-sort-18",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 310, 272, 26, 174, 206, 94, 356",
+    "task": "sort"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-10",
+    "prompt": "A parcel weighs 48 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-01",
+    "prompt": "A parcel weighs 19 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "label": "item-55-58",
+      "total": 3190
+    },
+    "id": "primary-structured-04",
+    "prompt": "An inventory entry has label \"item-55-58\", quantity 55, and unit price 58. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "label": "item-64-20",
+      "total": 1280
+    },
+    "id": "primary-structured-00",
+    "prompt": "An inventory entry has label \"item-64-20\", quantity 64, and unit price 20. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "label": "item-57-94",
+      "total": 5358
+    },
+    "id": "primary-structured-13",
+    "prompt": "An inventory entry has label \"item-57-94\", quantity 57, and unit price 94. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "age": 19,
+      "name": "Leo"
+    },
+    "id": "primary-json-02",
+    "prompt": "Leo is 19 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-09",
+    "prompt": "A parcel weighs 26 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "age": 32,
+      "name": "Mina"
+    },
+    "id": "primary-json-13",
+    "prompt": "Mina is 32 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-02",
+    "prompt": "A parcel weighs 23 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "label": "item-62-53",
+      "total": 3286
+    },
+    "id": "primary-structured-07",
+    "prompt": "An inventory entry has label \"item-62-53\", quantity 62, and unit price 53. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "age": 48,
+      "name": "Ada"
+    },
+    "id": "primary-json-00",
+    "prompt": "Ada is 48 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": 4631,
+    "id": "primary-arith-15",
+    "prompt": "Calculate 95 + 56 × 81. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": 2035,
+    "id": "primary-arith-19",
+    "prompt": "Calculate 83 + 32 × 61. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": 7946,
+    "id": "primary-arith-17",
+    "prompt": "Calculate 74 + 96 × 82. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "age": 34,
+      "name": "Omar"
+    },
+    "id": "primary-json-07",
+    "prompt": "Omar is 34 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "label": "item-19-76",
+      "total": 1444
+    },
+    "id": "primary-structured-11",
+    "prompt": "An inventory entry has label \"item-19-76\", quantity 19, and unit price 76. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": [
+      72,
+      81,
+      121,
+      165,
+      292,
+      324,
+      486
+    ],
+    "id": "primary-sort-03",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 72, 292, 81, 121, 165, 486, 324",
+    "task": "sort"
+  },
+  {
+    "answer": {
+      "label": "item-52-64",
+      "total": 3328
+    },
+    "id": "primary-structured-17",
+    "prompt": "An inventory entry has label \"item-52-64\", quantity 52, and unit price 64. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "age": 28,
+      "name": "Emil"
+    },
+    "id": "primary-json-03",
+    "prompt": "Emil is 28 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "label": "item-83-86",
+      "total": 7138
+    },
+    "id": "primary-structured-15",
+    "prompt": "An inventory entry has label \"item-83-86\", quantity 83, and unit price 86. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": [
+      147,
+      264,
+      317,
+      344,
+      377,
+      422,
+      443
+    ],
+    "id": "primary-sort-01",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 443, 317, 344, 264, 377, 422, 147",
+    "task": "sort"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-07",
+    "prompt": "A parcel weighs 40 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "age": 67,
+      "name": "Leo"
+    },
+    "id": "primary-json-04",
+    "prompt": "Leo is 67 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": {
+      "age": 42,
+      "name": "Mina"
+    },
+    "id": "primary-json-19",
+    "prompt": "Mina is 42 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "primary-classify-19",
+    "prompt": "A parcel weighs 59 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": [
+      69,
+      157,
+      243,
+      253,
+      280,
+      424,
+      444
+    ],
+    "id": "primary-sort-17",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 157, 253, 424, 69, 444, 243, 280",
+    "task": "sort"
+  },
+  {
+    "answer": 7017,
+    "id": "primary-arith-07",
+    "prompt": "Calculate 75 + 78 × 89. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": {
+      "label": "item-93-75",
+      "total": 6975
+    },
+    "id": "primary-structured-05",
+    "prompt": "An inventory entry has label \"item-93-75\", quantity 93, and unit price 75. Return only JSON with keys \"label\" (string) and \"total\" (integer, quantity times unit price).",
+    "task": "structured"
+  },
+  {
+    "answer": {
+      "age": 46,
+      "name": "Lina"
+    },
+    "id": "primary-json-17",
+    "prompt": "Lina is 46 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": "HEAVY",
+    "id": "primary-classify-17",
+    "prompt": "A parcel weighs 94 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": [
+      74,
+      162,
+      195,
+      207,
+      286,
+      366,
+      457
+    ],
+    "id": "primary-sort-11",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 286, 207, 74, 195, 366, 457, 162",
+    "task": "sort"
+  },
+  {
+    "answer": [
+      162,
+      277,
+      332,
+      346,
+      355,
+      370,
+      496
+    ],
+    "id": "primary-sort-15",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 370, 332, 346, 162, 355, 496, 277",
+    "task": "sort"
+  },
+  {
+    "answer": 4709,
+    "id": "primary-arith-18",
+    "prompt": "Calculate 29 + 72 × 65. Return only the integer.",
+    "task": "arith"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-06",
+    "prompt": "A parcel weighs 20 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  },
+  {
+    "answer": {
+      "age": 14,
+      "name": "Ada"
+    },
+    "id": "primary-json-15",
+    "prompt": "Ada is 14 years old. Return only a JSON object with keys \"name\" (string) and \"age\" (integer).",
+    "task": "json"
+  },
+  {
+    "answer": [
+      36,
+      111,
+      225,
+      295,
+      310,
+      385,
+      464
+    ],
+    "id": "primary-sort-06",
+    "prompt": "Sort these integers in ascending order. Return only comma-separated integers: 464, 36, 385, 111, 295, 225, 310",
+    "task": "sort"
+  },
+  {
+    "answer": "LIGHT",
+    "id": "primary-classify-00",
+    "prompt": "A parcel weighs 53 units. Classify it as LIGHT if weight is less than 55, otherwise HEAVY. Return only the class.",
+    "task": "classify"
+  }
+]
