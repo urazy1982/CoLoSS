@@ -1,0 +1,108 @@
+{
+ "method": "paired percentile cluster bootstrap, 10000 replicates, seed 20261205, one grouping at a time; individual 95% level; exploratory sensitivity, not family-wise",
+ "libraries": {
+  "P1": {
+   "topic": {
+    "labels": {
+     "INCONCLUSIVE": 42,
+     "NEGATIVE": 3,
+     "POSITIVE": 12
+    },
+    "agree_with_frozen": 57,
+    "of": 57,
+    "transitions": {
+     "INCONCLUSIVE->INCONCLUSIVE": 42,
+     "NEGATIVE->NEGATIVE": 3,
+     "POSITIVE->POSITIVE": 12
+    },
+    "positive_vs_negative_swaps": 0,
+    "planted_pair_supersets_positive": 12
+   },
+   "template": {
+    "labels": {
+     "INCONCLUSIVE": 44,
+     "NEGATIVE": 3,
+     "POSITIVE": 10
+    },
+    "agree_with_frozen": 55,
+    "of": 57,
+    "transitions": {
+     "INCONCLUSIVE->INCONCLUSIVE": 42,
+     "NEGATIVE->NEGATIVE": 3,
+     "POSITIVE->POSITIVE": 10,
+     "POSITIVE->INCONCLUSIVE": 2
+    },
+    "positive_vs_negative_swaps": 0,
+    "planted_pair_supersets_positive": 10
+   }
+  },
+  "L2": {
+   "topic": {
+    "labels": {
+     "NEGATIVE": 24,
+     "INCONCLUSIVE": 17,
+     "POSITIVE": 16
+    },
+    "agree_with_frozen": 57,
+    "of": 57,
+    "transitions": {
+     "NEGATIVE->NEGATIVE": 24,
+     "INCONCLUSIVE->INCONCLUSIVE": 17,
+     "POSITIVE->POSITIVE": 16
+    },
+    "positive_vs_negative_swaps": 0,
+    "planted_pair_supersets_positive": 16
+   },
+   "template": {
+    "labels": {
+     "NEGATIVE": 24,
+     "INCONCLUSIVE": 17,
+     "POSITIVE": 16
+    },
+    "agree_with_frozen": 57,
+    "of": 57,
+    "transitions": {
+     "NEGATIVE->NEGATIVE": 24,
+     "INCONCLUSIVE->INCONCLUSIVE": 17,
+     "POSITIVE->POSITIVE": 16
+    },
+    "positive_vs_negative_swaps": 0,
+    "planted_pair_supersets_positive": 16
+   }
+  },
+  "L3": {
+   "topic": {
+    "labels": {
+     "INCONCLUSIVE": 14,
+     "NEGATIVE": 27,
+     "POSITIVE": 16
+    },
+    "agree_with_frozen": 57,
+    "of": 57,
+    "transitions": {
+     "INCONCLUSIVE->INCONCLUSIVE": 14,
+     "NEGATIVE->NEGATIVE": 27,
+     "POSITIVE->POSITIVE": 16
+    },
+    "positive_vs_negative_swaps": 0,
+    "planted_pair_supersets_positive": 16
+   },
+   "template": {
+    "labels": {
+     "INCONCLUSIVE": 14,
+     "NEGATIVE": 27,
+     "POSITIVE": 16
+    },
+    "agree_with_frozen": 57,
+    "of": 57,
+    "transitions": {
+     "INCONCLUSIVE->INCONCLUSIVE": 14,
+     "NEGATIVE->NEGATIVE": 27,
+     "POSITIVE->POSITIVE": 16
+    },
+    "positive_vs_negative_swaps": 0,
+    "planted_pair_supersets_positive": 16
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "reference": "strict-scorer collapse (validity < 0.25 under the strict parser, or >=25% empty); not an independent ground truth",
+ "libraries": {
+  "P1": {
+   "TP": 45,
+   "FN": 9,
+   "FP": 0,
+   "TN": 10,
+   "sensitivity": 0.833,
+   "specificity": 1.0
+  },
+  "L2": {
+   "TP": 6,
+   "FN": 0,
+   "FP": 0,
+   "TN": 58,
+   "sensitivity": 1.0,
+   "specificity": 1.0
+  },
+  "L3": {
+   "TP": 0,
+   "FN": 0,
+   "FP": 0,
+   "TN": 64,
+   "sensitivity": null,
+   "specificity": 1.0
+  }
+ }
+}

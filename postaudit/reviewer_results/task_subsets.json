@@ -1,0 +1,162 @@
+{
+ "P1": {
+  "default (json+sort)": {
+   "INCONCLUSIVE": 42,
+   "NEGATIVE": 3,
+   "POSITIVE": 12
+  },
+  "default_classes": {
+   "Collapsed": 45,
+   "Degraded": 10,
+   "Functional": 2
+  },
+  "json only": {
+   "labels": {
+    "INCONCLUSIVE": 41,
+    "NEGATIVE": 4,
+    "POSITIVE": 12
+   },
+   "classes": {
+    "Collapsed": 47,
+    "Functional": 8,
+    "Degraded": 2
+   },
+   "changed": 1,
+   "positive_set_unchanged": true,
+   "class_changes": 10
+  },
+  "sort only": {
+   "labels": {
+    "INCONCLUSIVE": 45,
+    "POSITIVE": 12
+   },
+   "classes": {
+    "Collapsed": 49,
+    "Functional": 2,
+    "Degraded": 6
+   },
+   "changed": 3,
+   "positive_set_unchanged": true,
+   "class_changes": 14
+  },
+  "json+sort+arith": {
+   "labels": {
+    "INCONCLUSIVE": 42,
+    "NEGATIVE": 3,
+    "POSITIVE": 12
+   },
+   "classes": {
+    "Collapsed": 48,
+    "Degraded": 9
+   },
+   "changed": 0,
+   "positive_set_unchanged": true,
+   "class_changes": 5
+  }
+ },
+ "L2": {
+  "default (json+sort)": {
+   "NEGATIVE": 24,
+   "INCONCLUSIVE": 17,
+   "POSITIVE": 16
+  },
+  "default_classes": {
+   "Functional": 50,
+   "Degraded": 1,
+   "Collapsed": 6
+  },
+  "json only": {
+   "labels": {
+    "NEGATIVE": 24,
+    "INCONCLUSIVE": 17,
+    "POSITIVE": 16
+   },
+   "classes": {
+    "Functional": 51,
+    "Collapsed": 6
+   },
+   "changed": 0,
+   "positive_set_unchanged": true,
+   "class_changes": 1
+  },
+  "sort only": {
+   "labels": {
+    "NEGATIVE": 24,
+    "INCONCLUSIVE": 17,
+    "POSITIVE": 16
+   },
+   "classes": {
+    "Functional": 50,
+    "Degraded": 1,
+    "Collapsed": 6
+   },
+   "changed": 0,
+   "positive_set_unchanged": true,
+   "class_changes": 0
+  },
+  "json+sort+arith": {
+   "labels": {
+    "NEGATIVE": 24,
+    "INCONCLUSIVE": 17,
+    "POSITIVE": 16
+   },
+   "classes": {
+    "Degraded": 51,
+    "Collapsed": 6
+   },
+   "changed": 0,
+   "positive_set_unchanged": true,
+   "class_changes": 50
+  }
+ },
+ "L3": {
+  "default (json+sort)": {
+   "INCONCLUSIVE": 14,
+   "NEGATIVE": 27,
+   "POSITIVE": 16
+  },
+  "default_classes": {
+   "Functional": 57
+  },
+  "json only": {
+   "labels": {
+    "INCONCLUSIVE": 14,
+    "NEGATIVE": 27,
+    "POSITIVE": 16
+   },
+   "classes": {
+    "Functional": 57
+   },
+   "changed": 0,
+   "positive_set_unchanged": true,
+   "class_changes": 0
+  },
+  "sort only": {
+   "labels": {
+    "INCONCLUSIVE": 14,
+    "NEGATIVE": 27,
+    "POSITIVE": 16
+   },
+   "classes": {
+    "Functional": 56,
+    "Degraded": 1
+   },
+   "changed": 0,
+   "positive_set_unchanged": true,
+   "class_changes": 1
+  },
+  "json+sort+arith": {
+   "labels": {
+    "INCONCLUSIVE": 14,
+    "NEGATIVE": 27,
+    "POSITIVE": 16
+   },
+   "classes": {
+    "Degraded": 57
+   },
+   "changed": 0,
+   "positive_set_unchanged": true,
+   "class_changes": 57
+  }
+ }
+}

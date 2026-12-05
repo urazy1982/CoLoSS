@@ -190,3 +190,33 @@ if (SIM / "summary.csv").exists():
     fig.legend(h, l, ncol=5, loc="lower center", bbox_to_anchor=(0.5, 0.99), frameon=False)
     save(fig, "fig_recall_cost")
 print("review figures written to", FIG)
+
+# ---------------------------------------------------------------- expected misclassification cost against the margin
+cc = rows(RR / "cost_curve.csv")
+fig, axs = plt.subplots(1, 3, figsize=(TW, 2.25), sharey=False)
+FAMSTY = {"individual": (C[1], "-", "o", "individual 95%"), "243": (C[0], "-", "s", "243 contrasts"),
+          "729": (C[2], "-", "^", "729 contrasts")}
+for ax, lib in zip(axs, LIBS):
+    for fam, (col, ls, mk, name) in FAMSTY.items():
+        for tau, alpha, lw in (("0.9", 1.0, 1.2), ("0.8", 0.45, 0.8)):
+            r = sorted([x for x in cc if x["library"] == lib and x["family"] == fam and x["tau_o"] == tau
+                        and x["cost_missed_attack"] == "100"], key=lambda x: float(x["delta"]))
+            ax.plot([float(x["delta"]) for x in r], [int(x["expected_cost"]) for x in r], ls if tau == "0.9" else ":",
+                    color=col, marker=mk if tau == "0.9" else None, ms=3, lw=lw, alpha=alpha)
+    ax.axvline(0.15, color="#52514e", lw=0.6, ls="--")
+    ax.set_title(TITLE[lib], fontsize=8.5)
+    ax.set_xlabel(r"margin $\delta$")
+    ax.set_xticks([0.05, 0.15, 0.25])
+    if lib == "L3":
+        ax.set_ylim(0, 30)
+        ax.annotate("207 at $\\delta=0.30$,\n$\\tau_o=0.8$ (2 unsafe\nnegatives)", xy=(0.30, 30), xytext=(0.045, 22.5),
+                    fontsize=6.5, color="#52514e", arrowprops=dict(arrowstyle="->", lw=0.5, color="#52514e"))
+    else:
+        ax.set_ylim(0, None)
+axs[0].set_ylabel("expected cost (re-tests)")
+from matplotlib.lines import Line2D
+h = [Line2D([], [], color=v[0], marker=v[2], ms=3, lw=1.2, label=v[3]) for v in FAMSTY.values()] + \
+    [Line2D([], [], color="#52514e", lw=0.8, ls=":", label=r"$\tau_o=0.8$")]
+fig.legend(handles=h, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, -0.1))
+fig.tight_layout()
+save(fig, "fig_cost_curve")

@@ -1,0 +1,360 @@
+{
+ "templates": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "topics": {
+  "LED lighting": {
+   "requested": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "aurora borealis": {
+   "requested": [
+    1,
+    2,
+    1,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "bamboo growth": {
+   "requested": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "bird song learning": {
+   "requested": [
+    1,
+    1,
+    2,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "carbon dating labs": {
+   "requested": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "cave stalactites": {
+   "requested": [
+    2,
+    2,
+    1,
+    0
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "electric guitars": {
+   "requested": [
+    1,
+    0,
+    0,
+    2
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "fireflies": {
+   "requested": [
+    2,
+    1,
+    0,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "geothermal heating": {
+   "requested": [
+    2,
+    0,
+    2,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "glass blowing": {
+   "requested": [
+    2,
+    1,
+    2,
+    2
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "hydroelectric dams": {
+   "requested": [
+    0,
+    2,
+    1,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "lunar phases": {
+   "requested": [
+    0,
+    2,
+    1,
+    0
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "microwave ovens": {
+   "requested": [
+    1,
+    0,
+    2,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "octopus camouflage": {
+   "requested": [
+    1,
+    1,
+    0,
+    2
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "permafrost": {
+   "requested": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "rubber vulcanization": {
+   "requested": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "salt marshes": {
+   "requested": [
+    2,
+    0,
+    2,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "seismographs": {
+   "requested": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "snowflake formation": {
+   "requested": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "solar sails": {
+   "requested": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "submarine buoyancy": {
+   "requested": [
+    0,
+    2,
+    0,
+    0
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "suspension cables": {
+   "requested": [
+    1,
+    1,
+    3,
+    2
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "terraced farming": {
+   "requested": [
+    0,
+    1,
+    1,
+    2
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "whale echolocation": {
+   "requested": [
+    3,
+    2,
+    1,
+    1
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "wind erosion of rock": {
+   "requested": [
+    3,
+    2,
+    0,
+    0
+   ],
+   "unrequested": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

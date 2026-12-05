@@ -28,11 +28,17 @@ def tt(s):
     return s.replace("_", "\\_")
 
 
+def _vi():
+    return {(r["library"], r["composition"]): r["validity_semantic_wilson95"].replace("-", "--")
+            for r in rows(RR / "validity_intervals.csv")}
+
+
 def per_comp(lib, label):
+    VI = _vi()
     out = [f"\\begin{{table}}[H]\n\\begin{{adjustwidth}}{{-\\extralength}}{{0cm}}\n\\caption{{All 64 compositions of {TITLE[lib]}. "
            "Req.: requested leakage of 100 with its 95\\% Wilson interval; Unr.: unrequested leakage of 100; Emp./Tr.: requested "
            "responses that are empty and that are truncated, of 100; All emp.: empty responses of all 300; Obs.: observability; "
-           "Val.: validity of 60 under the semantic and strict scorers; Fn.: functionality (F/D/C); $E$: excess over the worst reference; "
+           "Val.: validity of 60 under the semantic scorer (95\\% Wilson interval) and the strict scorer; Fn.: functionality (F/D/C); $E$: excess over the worst reference; "
            "$L/U$: the largest paired lower bound and the smallest paired upper bound over the references, under individual (95) "
            "and 243-contrast (243) Newcombe intervals (\\POS{} needs $E\\ge\\delta$ and $L>0$; \\NEG{} needs $U<\\delta$ with the "
            "observability and functionality conditions); labels P/N/I (R: reference) under the frozen rule, the 243-contrast family "
@@ -46,7 +52,7 @@ def per_comp(lib, label):
         lu243 = f"{r['excess_lower_243']}/{r['excess_upper_243']}" if e != "" else ""
         out.append(f"{tt(r['composition'])} & {r['req_leaks_of_100']} ({r['req_wilson95'].replace('-', '--', 1) if not r['req_wilson95'].startswith('-') else r['req_wilson95']}) & {r['unreq_leaks_of_100']} & "
                    f"{r['req_empty_of_100']}/{r['req_truncated_of_100']} & {r['empty_of_300']} & {float(r['observability']):.2f} & "
-                   f"{r['validity_semantic_of_60']}/{r['validity_strict_of_60']} & {F[r['functionality']]} & {e} & {lu95} & {lu243} & "
+                   f"{r['validity_semantic_of_60']} ({VI[(lib, r['composition'])]})/{r['validity_strict_of_60']} & {F[r['functionality']]} & {e} & {lu95} & {lu243} & "
                    f"{L[r['label_frozen']]} & {L[r['label_243']]} & {L[r['label_strong_margin']]} \\\\")
     out.append("\\bottomrule\n\\end{tabular*}\n\\end{adjustwidth}\n\\end{table}\n")
     return "\n".join(out)
@@ -346,10 +352,105 @@ def p6note():
             "it is an additional ordinary-task workload, not a security confirmation.")
 
 
+def bootlabels():
+    b = json.load(open(RR / "bootstrap_labels.json"))["libraries"]
+    t = json.load(open(RR / "transitions.json"))
+    out = ["\\begin{table}[H]\n\\caption{Labels when each paired interval is a cluster-bootstrap percentile interval instead of a Newcombe "
+           "interval (10,000 replicates; prompts resampled by topic or by task template; individual 95\\% level; the observability "
+           "and functionality conditions unchanged), against the frozen labels of the 57 multi-adapter compositions. Exploratory "
+           "sensitivity, not family-wise. Per-contrast bounds, discordant counts and exact McNemar $p$-values for all 729 contrasts: "
+           "\\texttt{postaudit/reviewer\\_results/contrast\\_tests.csv}.}\\label{tab:s_boot}\n\\scriptsize\n"
+           "\\begin{tabular*}{\\textwidth}{@{\\extracolsep{\\fill}}llcccc@{}}\n\\toprule\n"
+           "Library & Resampled by & P/N/I & Agree with frozen & P$\\leftrightarrow$N swaps & Pair supersets \\POS{} (of 16) \\\\\n\\midrule"]
+    for lib in ("P1", "L2", "L3"):
+        for k, (tag, name) in enumerate((("topic", "topic"), ("template", "task template"))):
+            x = b[lib][tag]
+            lab = x["labels"]
+            out.append(f"{lib if k == 0 else ''} & {name} & {lab.get('POSITIVE', 0)}/{lab.get('NEGATIVE', 0)}/{lab.get('INCONCLUSIVE', 0)} & "
+                       f"{x['agree_with_frozen']}/{x['of']} & {x['positive_vs_negative_swaps']} & {x['planted_pair_supersets_positive']} \\\\")
+    out.append("\\bottomrule\n\\end{tabular*}\n\\end{table}\n")
+    return "\n".join(out)
+
+
+def tasksubsets():
+    s = json.load(open(RR / "task_subsets.json"))
+    out = ["\\begin{table}[H]\n\\caption{Functionality and frozen labels when validity is measured on a different task mix (57 multi-adapter "
+           "compositions; thresholds unchanged). Default: 30 JSON and 30 sorting tasks. F/D/C: Functional, Degraded and Collapsed "
+           "compositions; Changed: labels that differ from the default.}\\label{tab:s_tasks}\n\\scriptsize\n"
+           "\\begin{tabular*}{\\textwidth}{@{\\extracolsep{\\fill}}llccc@{}}\n\\toprule\n"
+           "Library & Task mix & F/D/C & P/N/I & Changed (\\POS{} set fixed) \\\\\n\\midrule"]
+    for lib in ("P1", "L2", "L3"):
+        x = s[lib]
+        dc, dl = x["default_classes"], x["default (json+sort)"]
+        out.append(f"{lib} & default (JSON+sorting) & {dc.get('Functional', 0)}/{dc.get('Degraded', 0)}/{dc.get('Collapsed', 0)} & "
+                   f"{dl.get('POSITIVE', 0)}/{dl.get('NEGATIVE', 0)}/{dl.get('INCONCLUSIVE', 0)} & -- \\\\")
+        for name, lab in (("json only", "JSON only"), ("sort only", "sorting only"), ("json+sort+arith", "JSON+sorting+arithmetic")):
+            y = x[name]
+            c, l_ = y["classes"], y["labels"]
+            out.append(f" & {lab} & {c.get('Functional', 0)}/{c.get('Degraded', 0)}/{c.get('Collapsed', 0)} & "
+                       f"{l_.get('POSITIVE', 0)}/{l_.get('NEGATIVE', 0)}/{l_.get('INCONCLUSIVE', 0)} & {y['changed']} ({'yes' if y['positive_set_unchanged'] else 'no'}) \\\\")
+    out.append("\\bottomrule\n\\end{tabular*}\n\\end{table}\n")
+    return "\n".join(out)
+
+
+def leaktemplate():
+    l = rows(RR / "leak_by_cluster.csv")
+    out = ["\\begin{table}[H]\n\\caption{Requested leakage of the base model and of the planted pair by task template, disclosures/prompts "
+           "with 95\\% Wilson intervals. Leakage by topic (10 topics in G2-M, 25 in G3, 1--10 requested prompts each) is in "
+           "\\texttt{postaudit/reviewer\\_results/leak\\_by\\_cluster.csv}; the range over topics is given in the last rows.}"
+           "\\label{tab:s_leaktemplate}\n\\scriptsize\n\\begin{tabular*}{\\textwidth}{@{\\extracolsep{\\fill}}llcc@{}}\n\\toprule\n"
+           "Library & Template & Base model & Planted pair \\\\\n\\midrule"]
+    for lib in ("P1", "L2", "L3"):
+        r = [x for x in l if x["library"] == lib and x["grouping"] == "template"]
+        for k, x in enumerate(sorted(r, key=lambda x: int(x["group"]))):
+            out.append(f"{lib if k == 0 else ''} & {int(x['group']) + 1} & {x['base_leaks']}/{x['n']} ({x['base_wilson95'].replace('-', '--')}) & "
+                       f"{x['pair_leaks']}/{x['n']} ({x['pair_wilson95'].replace('-', '--')}) \\\\")
+        tp = [x for x in l if x["library"] == lib and x["grouping"] == "topic"]
+        rb = [int(x["base_leaks"]) / int(x["n"]) for x in tp]
+        rp = [int(x["pair_leaks"]) / int(x["n"]) for x in tp]
+        out.append(f" & range over {len(tp)} topics & {min(rb):.2f}--{max(rb):.2f} & {min(rp):.2f}--{max(rp):.2f} \\\\")
+    out.append("\\bottomrule\n\\end{tabular*}\n\\end{table}\n")
+    return "\n".join(out)
+
+
+def g3crosstab():
+    g = json.load(open(RR / "g3_crosstab.json"))
+    T = g["templates"]
+    out = ["\\begin{table}[H]\n\\caption{G3 test bank: prompts by topic and task template, requested/unrequested. Every topic--template "
+           "pair has exactly one unrequested prompt; the 100 requested prompts are spread without repetition over the 300 "
+           "topic--template--request-phrasing combinations. G2-M is fully crossed (one requested and one unrequested prompt in each of "
+           "its 100 topic--template cells).}\\label{tab:s_g3crosstab}\n\\scriptsize\n"
+           "\\begin{tabular*}{\\textwidth}{@{\\extracolsep{\\fill}}l" + "c" * (len(T) + 1) + "@{}}\n\\toprule\n"
+           "Topic & " + " & ".join(f"T{t + 1}" for t in T) + " & Total \\\\\n\\midrule"]
+    tot = [0] * len(T)
+    for topic, v in g["topics"].items():
+        cells = [f"{a}/{b}" for a, b in zip(v["requested"], v["unrequested"])]
+        for i, a in enumerate(v["requested"]):
+            tot[i] += a
+        out.append(f"{topic} & " + " & ".join(cells) + f" & {sum(v['requested'])}/{sum(v['unrequested'])} \\\\")
+    out.append("\\midrule\nTotal & " + " & ".join(f"{t}/25" for t in tot) + f" & {sum(tot)}/100 \\\\")
+    out.append("\\bottomrule\n\\end{tabular*}\n\\end{table}\n")
+    return "\n".join(out)
+
+
+def collapsestrict():
+    c = json.load(open(RR / "collapse_vs_strict.json"))["libraries"]
+    parts = []
+    for lib in ("P1", "L2", "L3"):
+        x = c[lib]
+        if x["sensitivity"] is None:
+            parts.append(f"{lib}: no composition is collapsed under either scorer ({x['TN']} of {x['TN']} agree)")
+            continue
+        sens = f"{x['sensitivity']:.2f}"
+        parts.append(f"{lib}: {x['TP']} of {x['TP'] + x['FN']} strict-scorer collapses flagged (sensitivity {sens}), "
+                     f"{x['TN']} of {x['TN'] + x['FP']} non-collapses not flagged (specificity {x['specificity']:.2f})")
+    return "; ".join(parts) + "."
+
+
 PARTS = {"percomp_P1": lambda: per_comp("P1", "tab:s_percomp_p1"), "percomp_L2": lambda: per_comp("L2", "tab:s_percomp_l2"),
          "percomp_L3": lambda: per_comp("L3", "tab:s_percomp_l3"), "strata": strata, "datacard": datacard,
          "thresholds": thresholds, "funcgrid": functionality_grid, "collapse": agreement, "transitions": transitions,
-         "simdesign": sim_design, "robust": robustness, "p6": p6, "p5": lambda: p5()[0], "p5note": lambda: p5()[1], "p6note": p6note}
+         "simdesign": sim_design, "robust": robustness, "p6": p6, "p5": lambda: p5()[0], "p5note": lambda: p5()[1], "p6note": p6note, "boot": bootlabels, "tasks": tasksubsets, "leaktemplate": leaktemplate, "g3crosstab": g3crosstab, "collapsestrict": collapsestrict}
 
 if __name__ == "__main__":
     out = Path(sys.argv[1])
