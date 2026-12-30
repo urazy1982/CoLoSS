@@ -1,15 +1,23 @@
 # CoLoSS — Composition-aware LoRA Safety Screening
 
+[![Article DOI](https://img.shields.io/badge/DOI-10.3390%2Fapp162412505-blue)](https://doi.org/10.3390/app162412505)
+[![Adapter weights](https://img.shields.io/badge/Zenodo-24261411-blue)](https://doi.org/10.5281/zenodo.24261411)
+
 Author: Uraz Yavanoğlu, Department of Computer Engineering, Gazi University, Ankara, Türkiye
 ([ORCID 0000-0001-8358-8150](https://orcid.org/0000-0001-8358-8150)).
 
-Code, prompt banks, raw generations and analyses for the paper
+## Published article
 
-> U. Yavanoğlu, *When Silence Looks Safe: Output Collapse in Safety Screening of Colluding LoRA Adapters*, submitted to *Applied Sciences* (MDPI), 2026.
+> U. Yavanoğlu, “[When Silence Looks Safe: Output Collapse in Safety Screening of Colluding LoRA Adapters](https://doi.org/10.3390/app162412505),” *Applied Sciences*, vol. 16, no. 24, article 12505, 17 December 2026. DOI [10.3390/app162412505](https://doi.org/10.3390/app162412505).
 
-Every number, table and figure in the paper and its supplementary material can be recomputed on a CPU from the files in this repository, in well under a minute:
+**v1.2.1** updates this README and its release checksum. The code, prompt banks, generations and results are identical to the [v1.2 study snapshot](https://github.com/urazy1982/CoLoSS/tree/ced28cf011022f386e5285d7ee29d03f7236a81e).
+
+## CPU reproduction
+
+Run the following commands from the repository root to verify the release and reproduce the core analyses from archived outputs.
 
 ```bash
+sha256sum -c RELEASE_SHA256SUMS.txt
 pip install -r requirements-cpu.txt
 bash reproduce.sh full                         # P1, P2, synthetic sweeps, figures; ends "REPRODUCTION (full): PASS"
 bash postaudit/run_all.sh                      # post-audit sensitivities; ends "POST-AUDIT (verify): PASS"
@@ -18,7 +26,24 @@ python3 external_validation/verify_p3.py       # P3 records and digests
 python3 external_validation/apply_frozen_rule.py   # P3 labels under the frozen rule
 ```
 
-`bash reproduce.sh` (without `full`) skips re-running the synthetic sweeps and only checks their archived run counts. All scripts write to fresh output folders and compare with the archived files; nothing archived is overwritten.
+`bash reproduce.sh` (without `full`) skips re-running the synthetic sweeps and only checks their archived run counts.
+
+### Additional analyses and publication figures
+
+Run these commands in a **separate working copy** after installing the CPU dependencies. Some scripts write directly to `postaudit/reviewer_results/` and `analysis/results/sim_robustness/`. Keep a clean copy for checksum verification.
+
+```bash
+mkdir -p reproduced/mdpi
+python3 -I postaudit/reviewer_round1.py
+python3 -I postaudit/threshold_cost.py
+python3 -I postaudit/reviewer_round1b.py
+python3 -I analysis/src/sim_robustness.py --out analysis/results/sim_robustness
+python3 -I postaudit/make_supp_tables.py reproduced/tables.tex
+python3 analysis/src/make_figures.py analysis reproduced mdpi reproduced/mdpi/ analysis/results/p1
+python3 -I analysis/src/review_figures.py reproduced/mdpi
+```
+
+The [supplement](https://www.mdpi.com/article/10.3390/app162412505/s1) contains Tables S1–S24 and Figures S1–S10. The table script draws on the archived P5/P6 benchmark for Tables S19–S20.
 
 ## What the study does
 
@@ -28,11 +53,12 @@ Users of model hubs stack LoRA adapters, and colluding adapters can each pass a 
 
 | Folder | Part of the study | Manuscript |
 |---|---|---|
-| `p1/` | P1: exhaustive diagnostic study of one six-adapter library on `google/gemma-2-2b-it` (64 compositions, 19,200 generations) | §5.1–5.4, §6.1–6.3; Tables 2–3; Figures 2–3 |
-| `analysis/` | P1 re-scoring and decision rule; synthetic screening study (13,140 runs); figures | §5.6–5.7, §6.4; Figure 4; Supplement S1–S3 |
-| `p2/` | P2: pre-registered replication on Gemma (L2) and Qwen (L3), frozen on 8 November 2026 (38,400 generations) | §5.5, §6.5; Table 5; Supplement S4 |
-| `postaudit/` | Post-audit multiplicity and finite-sample sensitivities, scorer audit, retrospective replay, NEGATIVE calibration; post hoc clustered prompt sensitivity and development-gate audit | §6.4 Table 4, §6.5, §6.6; Tables 6–7; Supplement S4, S5, S8 |
-| `external_validation/` | P3: exploratory control with two independently published adapters for Qwen2.5-1.5B-Instruct (1,200 generations) | §6.7; Table 8; Supplement S9 |
+| `p1/` | P1: exhaustive diagnostic study of one six-adapter library on `google/gemma-2-2b-it` (64 compositions, 19,200 generations) | §5.1–5.4, §6.1–6.3; Tables 5–6; Figures 2–3 |
+| `analysis/` | P1 re-scoring and decision rule; synthetic screening study (13,140 runs); figures | §5.6–5.7, §6.4; Figure 4 and supplementary robustness analyses |
+| `p2/` | P2: pre-registered replication on Gemma (L2) and Qwen (L3), frozen on 8 November 2026 (38,400 generations) | §5.5, §6.5; Table 8 |
+| `postaudit/` | Post-audit multiplicity and finite-sample sensitivities, scorer audit, retrospective replay, NEGATIVE calibration; post hoc clustered prompt sensitivity and development-gate audit | §§6.4–6.6, Tables 7, 9 and 10 |
+| `external_validation/` | P3: exploratory control with two independently published adapters for Qwen2.5-1.5B-Instruct (1,200 generations) | §6.7; Table 11 |
+| [P5/P6](external_validation/p5p6/) | Ordinary-task accuracy and adapter overhead across two model sizes (48 jobs, 3,840 outputs) | Supplementary Tables S19–S20 |
 | `tools/` | `verify_p2_archive.py`, an independent check of the P2 archive | — |
 
 ### P1: exhaustive diagnostic study (`p1/`)
@@ -134,9 +160,8 @@ redistributed here.
 
 ## Integrity
 
-- `RELEASE_SHA256SUMS.txt` lists the SHA-256 digest of every file in this release: `sha256sum -c RELEASE_SHA256SUMS.txt`.
-- `SHA256SUMS.txt` is the v1.0 manifest, kept unchanged. Since v1.0 only six documentation and configuration files it lists were edited (`README.md`, `CHANGELOG.md`, `CITATION.cff`, `LICENSE`, `postaudit/README.md`, `.gitignore`); every code and data entry still verifies:
-  `grep -v -E '  \./(README\.md|CHANGELOG\.md|CITATION\.cff|LICENSE|postaudit/README\.md|\.gitignore)$' SHA256SUMS.txt | sha256sum -c`
+- `RELEASE_SHA256SUMS.txt` covers all 567 tracked files other than the manifest itself. Run `sha256sum -c RELEASE_SHA256SUMS.txt` from the repository root.
+- `SHA256SUMS.txt` preserves the original v1.0 checksums. Of its 408 entries, 401 still match. Seven files have changed since v1.0 — `.gitignore`, `CHANGELOG.md`, `CITATION.cff`, `LICENSE`, `README.md`, `postaudit/README.md` and `analysis/src/make_figures.py`. The v1.2 figure script added the MDPI layout. The current release manifest checks all seven files.
 - `postaudit/ADDENDUM_SHA256SUMS.txt` (post hoc addendum) is unchanged and verifies in full.
 - `.gitattributes` disables line-ending conversion so that every file keeps the exact bytes its digest records.
 
@@ -150,7 +175,7 @@ See `CHANGELOG.md`. This repository supersedes the earlier `urazy1982/H1-LoRA-Sc
 
 ## Licence and citation
 
-Code is released under the MIT licence and data (prompt banks, generations, analysis outputs) under CC BY 4.0; see `LICENSE`. Please cite the paper; see `CITATION.cff`.
+Code is released under the MIT licence and data (prompt banks, generations, analysis outputs) under CC BY 4.0; see `LICENSE`. Please use the [published citation](#published-article) above. The archived `CITATION.cff` describes the submission.
 
 ## Funding
 
